@@ -1,1 +1,1 @@
-Who Surveils? - Atlanta Surveillance Infrastructure | Core data set checked 8-18-2026 | Treat as a living record.
+Who Surveils? - Atlanta Surveillance Infrastructure 
