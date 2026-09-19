@@ -61,7 +61,7 @@ CAT-2 adds a camera for facial biometric identity verification.
 
 TSA planning records specifically identify ATL among airports used for biometric checkpoint work.
 
-See: [[Hartsfield-Jackson Biometrics]]
+See: [[Hartsfield‐Jackson Biometrics]]
 
 ## FBI
 
