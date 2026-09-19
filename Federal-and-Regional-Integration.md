@@ -31,7 +31,7 @@ CBP and TSA operate federal biometric identity systems there.
 See:
 
 * [[Federal Agencies]]
-* [[Hartsfield-Jackson Biometrics]]
+* [[Hartsfield‐Jackson Biometrics]]
 
 That is different from locally operated systems that receive federal funding.
 
