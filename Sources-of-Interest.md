@@ -1,6 +1,6 @@
 # Verified Sources
 
-> All sources verified against the live Atlanta wiki as of 9/19/2026.
+> All sources verified against the live Atlanta wiki as of 9/19/2026. Reconciled again after the Metro Atlanta Surveillance Integration, Atlanta Regional ITS, Atlanta UASI, GISAC, and Federal and Regional Integration pages went live.
 
 Source index for the Atlanta wiki. Sources are grouped by the agency, organization, system, or vendor that produced them. A source only needs to appear here once even when it supports multiple wiki pages.
 
@@ -458,6 +458,37 @@ Maps the Atlanta Regional ITS Architecture to 23 CFR 940.11 systems-engineering 
 
 * https://itsarchitecture.atlantaregional.org/psea.htm
 
+
+### Regional Traffic Management - MP48
+
+Current architecture diagram used on the Atlanta Regional ITS page for GDOT TMC relationships with regional traffic centers and traffic-image/device exchanges.
+
+* https://itsarchitecture.atlantaregional.org/mppdfs/mp_48.pdf
+
+### Operational Concepts by Stakeholder
+
+Documents agency roles, Atlanta TCC/GDOT coordination, CCTV/sensor functions, public-safety interfaces, and the distinction between existing and planned functions.
+
+* https://itsarchitecture.atlantaregional.org/rptpdfs/rptOpsCon_RAD_IT.pdf
+
+### ITS Projects Inventory
+
+Regional project inventory including local CCTV expansion and upgrade projects.
+
+* https://itsarchitecture.atlantaregional.org/rptpdfs/rptProjectsListReport_RAD_IT.pdf
+
+### ARC Regional ITS Inventory Summary
+
+Documents regional inventory collection for CCTV cameras, traffic signals, ITS cabinets, and fiber.
+
+* https://cdn.atlantaregional.org/wp-content/uploads/arc-tsmo-regional-inventory-summary.pdf
+
+### ARC 2026-2027 TSMO / ITS Architecture Update
+
+Current ARC procurement showing that the regional TSMO Plan and ITS Architecture are undergoing another update.
+
+* https://procurement.atlantaregional.org/opportunities/atlanta-regional-transportation-systems-management-and-operations-tsmo-plan-and-regional-its-architecture-update/
+
 ### GDOT Fact Book
 
 Historical description of NaviGAtor, the Atlanta TMC, CCTV, video detection, ramp meters, and dynamic message signs.
@@ -527,6 +558,44 @@ Documents the status of the Clayton / DeKalb / Gwinnett Axon-Fusus renewal proje
 Documents Homeland Security Grant Program work involving security cameras and a video/information-sharing system for MARTA.
 
 * https://cdn.atlantaregional.org/wp-content/uploads/arc-2024-work-program-mid-year-report-final.pdf
+
+
+### Atlanta UASI Overview
+
+Current ARC overview documenting the six member jurisdictions, governance structure, committees, interoperable communications, helicopter digital cameras, aviation video downlink, mobile command equipment, and regional training.
+
+* https://cdn.atlantaregional.org/wp-content/uploads/uasi-one-pager-final.pdf
+
+### Senior Policy Group
+
+Current Atlanta UASI governance record.
+
+* https://atlantaregional.org/board-committee-portal/committees/senior-policy-group/
+* https://atlantaregional.org/glossary/senior-policy-group/
+
+### Urban Area Working Group
+
+Current ARC description of UAWG membership and role, including police, fire, emergency management, MARTA, CDC, Grady, state public health, and private-sector participation.
+
+* https://atlantaregional.org/glossary/urban-area-working-group/
+
+### 2024 Final Work Program Report
+
+Documents the status and delay of the MARTA video/information-sharing project.
+
+* https://cdn.atlantaregional.org/wp-content/uploads/arc-2024-work-program-final-report-.pdf
+
+### Historical UASI Accomplishments
+
+Documents regional command-and-control communications, modernization/standardization of aviation video downlink, state video interoperability, and mutual-aid capability.
+
+* https://cdn.atlantaregional.org/wp-content/uploads/atlanta-uasi-rfq-exhibits-3-thru-5-010819.pdf
+
+### 2026 Work Program
+
+Documents current subrecipient equipment monitoring, jurisdiction MOUs, regional training, equipment acquisition, and management of multiple active grant years.
+
+* https://cdn.atlantaregional.org/wp-content/uploads/arc-2026-proposed-budget-and-work-program-.pdf
 
 ---
 
@@ -702,6 +771,70 @@ Federal audit documenting Atlanta as an expanded Securing the Cities region.
 
 ---
 
+
+## GISAC / Georgia Bureau of Investigation
+
+### Georgia Information Sharing and Analysis Center
+
+Current GBI page documenting GISAC as Georgia's state fusion center, GBI management, counterterrorism/criminal-intelligence role, and local/state/federal information sharing.
+
+* https://investigative-gbi.georgia.gov/investigative-offices-and-services/specialized-units/ga-information-sharing-analysis-center
+
+### Privacy, Civil Rights and Civil Liberties
+
+Current GISAC privacy-policy framework.
+
+* https://gbi.georgia.gov/privacy-civil-rights-and-civil-liberties
+
+### GBI Directive 7-6 - Criminal Intelligence Operations and Privacy Protections
+
+2014-revised GBI directive documenting the GISAC criminal-intelligence system, suspicious activity reporting, NSI criteria, eGuardian/FBI Guardian referrals, dissemination, data ownership, privacy protections, and retention rules in effect at that time.
+
+* https://gbi.georgia.gov/sites/gbi.georgia.gov/files/related_files/document/1607730397-6-Criminal-Intelligence-Operations-and-Privacy-Protections.pdf
+
+### See Something Send Something
+
+Current GBI page documenting 24/7 Watch Desk processing of mobile-app tips.
+
+* https://gbi.georgia.gov/see-something-send-something
+
+### FY2026 GISAC Statistical Report
+
+Current GBI reporting on GISAC Watch Desk activity categories and volumes.
+
+* https://gbi.georgia.gov/document/document/april-2026-statistical-report/download
+
+### Georgia Terrorism Intelligence Project
+
+GBI material documenting statewide intelligence-sharing and analyst collaboration through GISAC.
+
+* https://gbi.georgia.gov/press-releases/2021-05-05/enhanced-law-enforcement-agency-collaboration-through-georgia-terrorism
+
+### GISAC Fusion Center of the Year
+
+Historical GBI description of GISAC's federal/state/local multi-agency structure and mission.
+
+* https://gbi.georgia.gov/press-releases/2012-04-11/georgia-information-sharing-and-analysis-center-named-fusion-center-year
+
+### FBI Atlanta / GISAC co-location
+
+FBI record documenting GISAC co-location with the FBI Atlanta Field Office for information, intelligence, and threat sharing.
+
+* https://www.fbi.gov/contact-us/field-offices/atlanta/news/press-releases/fbi-atlanta-hosts-ribbon-cutting-ceremony-at-its-new-mercer-atlanta-location
+
+---
+
+
+## DHS / FEMA Homeland Security Grant Program
+
+### Homeland Security Grant Program
+
+Federal program description used to establish the funding structure behind Atlanta UASI.
+
+* https://www.dhs.gov/prevention/clearinghouse-category/grant-funds
+
+---
+
 ## DHS / Federal Information Sharing
 
 ### Fusion Center Engagement and Information Sharing Strategy 2022-2026
@@ -709,6 +842,43 @@ Federal audit documenting Atlanta as an expanded Securing the Cities region.
 DHS documentation describing state and major urban-area fusion centers and state/local/federal information sharing.
 
 * https://www.dhs.gov/sites/default/files/2022-06/22_0513_ia_dhs-fusion-center-info-sharing-508.pdf
+
+
+### Fusion Centers and Emergency Operations Centers
+
+Current DHS description clarifying that fusion centers are state/local-owned and operated information-sharing hubs.
+
+* https://www.dhs.gov/fusion-centers-and-emergency-operations-centers
+
+### Fusion Center Foundational Guidance
+
+Federal guidance for fusion-center baseline capabilities and information sharing.
+
+* https://www.dhs.gov/fusion-center-foundational-guidance
+
+### Law Enforcement Information Sharing
+
+2025 DHS material describing fusion centers, DHS Intelligence & Analysis support, HSIN, and federal/state/local law-enforcement information sharing.
+
+* https://www.dhs.gov/sites/default/files/2025-03/25_0306_oslle_information-sharing-for-law-enforcement-communities.pdf
+
+### Coordinating Federal Support for Fusion Centers
+
+DHS material documenting federal support, NSI/JTTF relationships, and state/local ownership of fusion centers.
+
+* https://www.dhs.gov/sites/default/files/publications/coordinating-federal-support-for-fusion-centers-flyer-compliant.pdf
+
+### Nationwide Suspicious Activity Reporting Initiative - Partners
+
+Current DHS list of federal NSI partners.
+
+* https://www.dhs.gov/nationwide-sar-initiative-nsi/nsi-partners
+
+### National Network of Fusion Centers 2012
+
+Historical federal report documenting GISAC-to-fusion-center information sharing in an interstate investigation.
+
+* https://www.dhs.gov/sites/default/files/publications/2012%20National%20Network%20of%20Fusion%20Centers%20Final%20Report.pdf
 
 ---
 
@@ -719,6 +889,12 @@ DHS documentation describing state and major urban-area fusion centers and state
 Federal ITS architecture and systems-engineering requirements for qualifying federally funded ITS projects.
 
 * https://www.law.cornell.edu/cfr/text/23/part-940
+
+### 23 CFR 940.9
+
+Federal requirements for regional ITS architectures, including participating agencies, operational concepts, existing/planned interfaces, information exchanges, standards, and project sequencing.
+
+* https://www.law.cornell.edu/cfr/text/23/940.9
 
 ### 23 CFR 940.11
 
@@ -748,7 +924,7 @@ Interstate highway coverage requirements.
 
 ## Live Wiki Audit Note
 
-As of 9/19/2026, the live wiki contains 18 pages. This index has been reconciled against the source sections and factual claims on those live pages.
+As of 9/19/2026, GitHub's `_pages` listing shows 18 pages, but additional newer wiki pages are directly live even though they have not yet appeared in that index. This source index has been reconciled against the directly accessible live pages, including Metro Atlanta Surveillance Integration, Atlanta Regional ITS, Atlanta UASI, GISAC, and Federal and Regional Integration.
 
 The following distinctions are maintained throughout the wiki:
 
