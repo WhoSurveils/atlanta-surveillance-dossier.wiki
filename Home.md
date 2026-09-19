@@ -31,7 +31,7 @@ It is not limited to cameras. We are looking at govt bodies, police programs, pr
 * [[Flock Safety and LPR]]
 * [[MARTA Surveillance Network]]
 * [[GDOT NaviGAtor]]
-* [[Hartsfield-Jackson Biometrics]]
+* [[Hartsfield‐Jackson Biometrics]]
 * [[Securing the Cities]]
 
 ### Regional + federal
