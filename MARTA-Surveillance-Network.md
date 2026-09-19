@@ -22,7 +22,7 @@ MARTA Police monitor cameras covering:
 
 MARTA reported more than **12,000 cameras systemwide** in June 2026.
 
-The system is monitored around the clock through the MARTA Police [[MARTA Police Department|Real-Time Crime Center]].
+The system is monitored around the clock through the MARTA Police [[MARTA Police Department]].
 
 ## Real-Time Crime Center
 
