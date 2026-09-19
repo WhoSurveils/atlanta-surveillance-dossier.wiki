@@ -2,7 +2,9 @@
 
 > All sources verified as of 9/19/2026.
 
-This page is the source index for the Atlanta wiki. Sources are grouped by the agency, organization, system, or vendor that produced them.
+Source index for the Atlanta wiki. Sources are grouped by the agency, organization, system, or vendor that produced them.
+
+---
 
 ## Atlanta City Council
 
@@ -29,20 +31,28 @@ Requires video surveillance systems at Atlanta service stations(gas stations).
 
 ### 23-O-1402 - Security Camera Integration Readiness
 
-Requires Security Camera Integration Readiness for qualifying new commercial construction over 100,000 square feet.
+Requires Security Camera Integration Readiness for qualifying new construction over 100,000 square feet.
 
 * https://citycouncil.atlantaga.gov/Home/Components/News/News/3613/17
 * https://atlantacityga.iqm2.com/Citizens/Detail_LegiFile.aspx?Frame=&MeetingID=3802&MediaPosition=&ID=33189&CssClass=
+* https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/10376/1244986/pdf
+* https://library.municode.com/ga/atlanta/codes/code_of_ordinances?nodeId=PTIIICOORANDECO_APXBELCOAM
 
 ### 23-O-1606 - City camera compatibility
 
-Requires surveillance cameras bought for City parks or other City facilities to be compatible with APD video surveillance specifications.
+Requires surveillance cameras bought for City parks or other City facilities to be compatible with APD video-surveillance specifications.
 
 * https://citycouncil.atlantaga.gov/Home/Components/News/News/3673/175?backlist=%2F
 
 ---
 
 ## City of Atlanta / Atlanta Police Department
+
+### APD History - Operation Shield
+
+APD history page describing Operation Shield as an APF/APD initiative launched in 2007 and the VIC as a system for monitoring public and private camera feeds.
+
+* https://www.atlantapd.org/about-apd/apd-history
 
 ### 2011 - Operation Shield Video Integration Center
 
@@ -94,11 +104,27 @@ Historical snapshot describing more than 7,000 cameras in the VIC and partner ag
 
 * https://www.atlantaga.gov/Home/Components/News/News/4582/672?arch=1&npage=62
 
-### 2020 - VIC review
+### 2020 - VIC review / private-camera MOUs
 
-Mayor's order for a full assessment of the operation, location, coverage, operational status, technical relevance, and outstanding integration MOUs for cameras connected to the VIC.
+Mayoral Administrative Order directing a review of VIC cameras, operational status, technical relevance, and outstanding integration MOUs.
 
-* https://www.atlantaga.gov/Home/Components/News/News/13468/672?arch=1&npage=51
+Also documents limited City access to real-time visual image data from private surveillance systems under integration agreements.
+
+* https://citycouncil.atlantaga.gov/home/showpublisheddocument/4770/637395915133670000
+* https://www.atlantaga.gov/Home/Components/News/News/13468/672?npage=2
+
+### 2021 - One Atlanta: One APD Immediate Action Plan
+
+Lists expansion of the Operation Shield camera network as a City public-safety action.
+
+* https://www.atlantaga.gov/Home/Components/News/News/13541/672?backlist=%2F
+
+### 2021 - One Atlanta: One APD Community Policing Roadmap
+
+City roadmap describing expansion of the Operation Shield camera network and a long-term integration and maintenance plan.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/50607/637529589471600000
+* https://www.atlantaga.gov/Home/Components/News/News/13669/
 
 ### 2021 - Flock expansion
 
@@ -106,9 +132,23 @@ Documents APF's three-year partnership with Flock Safety and plans to add Flock 
 
 * https://www.atlantaga.gov/Home/Components/News/News/13687/
 
+### FY2023 Proposed Budget / APD Fusus implementation
+
+City budget record stating Fusus was implemented in January 2022 and documenting APD camera integration/registration counts at that time.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/55234
+
+### City of Atlanta Accountability Report - 2022
+
+Official City accountability report.
+
+Documents Fusus implementation in January 2022, historical integrated/registered camera counts, Atlanta Public Schools integration, City Hall Fusus accounts, City Hall migration to the Fusus cloud platform, and Securing the Cities equipment distribution.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/58351/638130982526330000
+
 ### Atlanta 311 - Fusus / Connect Atlanta
 
-City documentation stating APD implemented Fusus and describing camera registration, evidence requests, Evidence.com, and camera integration.
+City documentation stating APD implemented Fusus and describing camera registration, evidence requests, Evidence.com, and private camera integration.
 
 * https://coa311.powerappsportals.us/en-US/knowledgearticle/?code=KB0014062
 
@@ -128,13 +168,13 @@ Documents the APF/APD partnership, VIC, cameras, LPRs, communication devices, gu
 
 Current APF camera sponsorship information.
 
-Lists PTZ cameras, Quad + PTZ cameras, and LPRs along with approximate sponsorship costs.
+Lists PTZ cameras, Quad + PTZ cameras, and LPRs along with sponsorship information.
 
 * https://sites.google.com/atlantapolicefoundation.org/operation-shield/cameras
 
 ### Operation Shield - FAQ
 
-Documents APF's current statements on device ownership, APD control of footage/data, camera sponsorship, Flock LPR sponsorship, and Axis camera offerings.
+Documents APF statements on device ownership, APD control of footage/data, sponsorship, Flock LPRs, and Axis camera offerings.
 
 * https://sites.google.com/atlantapolicefoundation.org/operation-shield/faqs
 
@@ -152,7 +192,7 @@ Documents compatible radio hardware, APF subscriptions, Atlanta 911 programming,
 
 ### Connect Radio - Basic Training
 
-Documents unique subscriber call signs, aliases, P25 identification numbers, Atlanta 911 display behavior, radio programming, and major-event use.
+Documents subscriber call signs, aliases, P25 identification numbers, Atlanta 911 display behavior, radio programming, and major-event use.
 
 * https://sites.google.com/atlantapolicefoundation.org/comnet/home/basic-training
 
@@ -182,13 +222,14 @@ Lists a 10,000-camera integration goal and identifies GDOT traffic cameras, priv
 
 ### Buckhead Security Plan
 
-Documents APF/APD/Livable Buckhead plans for PTZ/LPR deployment, private-camera integration, maintenance, and VIC staffing.
+Documents public/private Operation Shield expansion, additional LPR/PTZ deployment, private-camera integration through Fusus / Connect Atlanta, camera maintenance, and VIC staffing.
 
+* https://citycouncil.atlantaga.gov/home/showpublisheddocument/8977/637814150019670000
 * https://sites.google.com/atlantapolicefoundation.org/the-buckhead-security-plan/plan-details
 
 ---
 
-## Connect Atlanta
+## Connect Atlanta / Private Camera Networks
 
 ### Connect Atlanta
 
@@ -198,9 +239,17 @@ Documents the difference between camera registration and direct camera integrati
 
 * https://connectatlanta.org/
 
+### Camera Registry
+
+Documents the APD-only camera registry.
+
+Explicitly states that registration does not provide APD access to the live video stream.
+
+* https://connectatlanta.org/camera-registration/
+
 ### Camera Integration
 
-Documents camera sharing through Axon FususCORE, owner-controlled sharing settings, and CORE Elite AI capabilities.
+Documents direct camera sharing through Axon FususCORE and owner-controlled sharing settings.
 
 * https://connectatlanta.org/camera-integration/
 
@@ -212,9 +261,34 @@ Documents camera sharing through Axon FususCORE, owner-controlled sharing settin
 
 Fulton County approval for up to $625,000 for Fusus using Atlanta Regional Commission Contract UA2206.
 
-Documents the Real-Time Command Center use case, video/data collection, regional information sharing, and the attached Clayton/DeKalb Fusus agreement.
+Documents the Real-Time Command Center use case, public/private video, fixed/mobile video, regional information sharing, and the attached Clayton/DeKalb Fusus agreement.
 
 * https://fulton.legistar.com/LegislationDetail.aspx?GUID=FA4B3209-FF4B-4CAA-B575-F07ED903467A&ID=6170997&Options=&Search=
+
+### ARC Contract UA2206
+
+The Fusus cooperative agreement and related Clayton/DeKalb material are attached to Fulton County item 23-0273.
+
+* https://fulton.legistar.com/LegislationDetail.aspx?GUID=FA4B3209-FF4B-4CAA-B575-F07ED903467A&ID=6170997&Options=&Search=
+
+### FY2025 Final Adopted Budget
+
+Documents Fulton County Sheriff's Office surveillance and investigative technology including Fusus Enterprise Services, Viglint Mobile LPR, Axon Air, and Flock Falcon.
+
+* https://www.fultoncountyga.gov/-/media/Departments/Finance/Budget/FULTON-COUNTY-FINAL-ADOPTED-BUDGET-BOOK-2025.pdf
+* https://fultoncountyga.gov/-/media/Departments/Finance/Budget/FY25-Fulton-County-Georgia---Final-Adopted-Budget-Booklet.pdf
+
+### FY2026 Adopted Budget
+
+Documents continued Fulton County funding for Axon-Fusus Real-Time Crime Center video-stream software, Axon digital evidence management, and Flock Falcon LPR cameras.
+
+* https://www.fultoncountyga.gov/-/media/Commissioners/2026/FY2026-Fulton-County-GA-Adopted-Budget.pdf
+
+### Fulton County Budget archive
+
+Official County budget index with adopted budget books by year.
+
+* https://www.fultoncountyga.gov/inside-fulton-county/open-government/budget
 
 ---
 
@@ -246,7 +320,7 @@ Documents LPR cameras at upgraded MARTA rail-station parking facilities.
 
 ### Axon body-worn cameras
 
-Board records for MARTA's Axon body-worn camera, video storage, and accessories contract.
+Board records for MARTA's Axon body-worn camera, video storage, Evidence.com, Signal Sidearm, and related equipment.
 
 * https://itsmarta.com/uploadedFiles/More/Board_of_Directors/Summary%20OPSS%2001182024.pdf
 * https://itsmarta.com/uploadedFiles/More/Board_of_Directors/Summary%20OPSS%2003262026.pdf
@@ -273,6 +347,14 @@ Historical procurement record for Apollo Video Technology bus and rail vehicle c
 
 ## GDOT / Atlanta Regional ITS
 
+### GDOT Transportation Management Center / resiliency
+
+Current GDOT description of the TMC.
+
+Documents roadway and intersection monitoring through CCTV and aerial drone imagery and the TMC's emergency-management role.
+
+* https://www.dot.ga.gov/GDOT/Pages/Resiliency.aspx
+
 ### GDOT NaviGAtor / Transportation Systems Management and Operations
 
 ARC description of NaviGAtor and regional traffic surveillance, including video detection, radar, and more than 450 CCTV cameras.
@@ -287,11 +369,31 @@ Documents participating agencies, interfaces, information exchanges, existing/pl
 
 * https://itsarchitecture.atlantaregional.org/
 
+### GDOT TMC element
+
+Current architecture entry for the GDOT Transportation Management Center.
+
+Lists regional interfaces with Atlanta, MARTA, GEMA, Georgia State Patrol, county/municipal traffic systems, and E911 centers.
+
+* https://itsarchitecture.atlantaregional.org/element.htm?id=1
+
 ### Architecture Interfaces
 
 Lists system-to-system interfaces defined in the Atlanta Regional ITS Architecture.
 
 * https://itsarchitecture.atlantaregional.org/interfaces.htm
+
+### Regional Traffic Management
+
+Documents regional exchanges including traffic images, incident information, road-network conditions, device status, and device-control requests.
+
+* https://itsarchitecture.atlantaregional.org/mppdfs/mp_84.pdf
+
+### GDOT Traffic Signal Control
+
+Documents traffic images flowing from field equipment to GDOT TMC and video-surveillance control flowing to field equipment.
+
+* https://itsarchitecture.atlantaregional.org/spinstance.htm?id=TM03-01
 
 ### ITS Projects
 
@@ -304,6 +406,24 @@ Lists projects mapped to the regional ITS architecture.
 Maps Atlanta's regional ITS architecture to federal 23 CFR 940.11 systems-engineering requirements.
 
 * https://itsarchitecture.atlantaregional.org/psea.htm
+
+### GDOT Fact Book
+
+Historical ITS description of NaviGAtor, the Atlanta TMC, CCTV, VDS, ramp meters, and dynamic message signs.
+
+* https://www.dot.ga.gov/PartnerSmart/Public/Documents/publications/FactBook/GeorgiaDOT-FactBook.pdf
+
+### GDOT NaviGAtor research
+
+Historical technical documentation for NaviGAtor cameras and video detection.
+
+* https://www.dot.ga.gov/BuildSmart/ResearchDocuments/10-03.pdf
+
+### GDOT CCTV GIS layer
+
+GDOT enterprise GIS service exposing the statewide CCTV camera layer.
+
+* https://enterprisegis.dot.ga.gov/hosting/rest/services/web_trafficcameras/MapServer/layers
 
 ---
 
@@ -357,11 +477,23 @@ Documents Axis cameras, Genetec AutoVu SharpV ALPR, Axis network audio, solar po
 
 * https://www.axis.com/dam/public/6d/04/0c/usa%3A-atlanta-police-foundation-en-US-118177.pdf
 
+### Axis / APF / Compass / Genetec mobile trailer award
+
+Axis newsroom record identifying APF, Compass Security Solutions, Genetec, and Axis in the Atlanta mobile surveillance trailer project.
+
+* https://newsroom.axis.com/en-us/news/axis-communications-project-with-atlanta-police-foundation-wins-bronze-globee-award
+
 ### Mobile trailer follow-up
 
 Later Axis case study documenting continued APD use of Compass mobile surveillance trailers.
 
 * https://www.axis.com/customer-story/atlanta-mobile-trailers-fusus
+
+### Axis glossary
+
+General Axis terminology reference retained from the original source page.
+
+* https://www.axis.com/glossary
 
 ---
 
@@ -370,8 +502,6 @@ Later Axis case study documenting continued APD use of Compass mobile surveillan
 ### Axon acquisition of Fusus
 
 Axon's February 1, 2024 announcement that it acquired Fusus.
-
-Useful for ownership history and current vendor naming.
 
 * https://investor.axon.com/2024-02-01-Axon-Accelerates-Real-Time-Operations-Solution-with-Strategic-Acquisition-of-Fusus
 
@@ -422,6 +552,12 @@ DHS documentation describing the role of state and major urban-area fusion cente
 ---
 
 ## Securing the Cities
+
+### City of Atlanta Accountability Report - 2022
+
+City record documenting Securing the Cities equipment, training, participating Metro Atlanta agencies, and the reported grant amount.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/58351/638130982526330000
 
 ### GAO-24-106922
 
