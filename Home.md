@@ -92,7 +92,7 @@ Current data supports:
 * Axis documents the initial downtown deployment as **17 AXIS Q60 PTZ Series cameras** feeding the [[Video Integration Center]].
 * The City opened the Video Integration Center in 2011 for centralized monitoring of public and private camera feeds.
 * [[Connect Atlanta]] uses [[Axon Fusus]] for camera registration, evidence requests, and voluntary live camera integration.
-* **21-R-3299** documents a City / APD / APF / Flock relationship through donated electronic access to [[Flock Safety and LPR|Flock license plate reader cameras]].
+* **21-R-3299** documents a City / APD / APF / Flock relationship through donated electronic access to [[Flock Safety and LPR]].
 * **23-O-1346** requires video surveillance systems at Atlanta service stations.
 * **23-O-1402** created a security camera integration readiness requirement for qualifying new commercial construction over 100,000 sq. ft.
 * **23-O-1606** requires surveillance cameras bought for City parks and other City facilities to be compatible with APD's video surveillance specifications.
