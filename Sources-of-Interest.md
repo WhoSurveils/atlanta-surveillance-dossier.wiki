@@ -104,6 +104,18 @@ Historical snapshot describing more than 7,000 cameras in the VIC and partner ag
 
 * https://www.atlantaga.gov/Home/Components/News/News/4582/672?arch=1&npage=62
 
+### 2016 - VIC Technology Enhancements
+
+Documents more than $350,000 in Renew Atlanta-funded VIC upgrades, approximately 7,500 integrated public/private cameras, analytical software, a high-definition video wall, and the ability to transmit feeds from 128 camera locations simultaneously.
+
+* https://www.atlantaga.gov/Home/Components/News/News/4868/672?arch=1&npage=7&seldept=1
+
+### 2016 - VIC Improvements media advisory
+
+City media advisory for the VIC technology-enhancement project.
+
+* https://www.atlantaga.gov/Home/Components/News/News/4860/1338?arch=1&npage=70
+
 ### 2020 - VIC review / private-camera MOUs
 
 Mayoral Administrative Order directing a review of VIC cameras, operational status, technical relevance, and outstanding integration MOUs.
@@ -235,7 +247,7 @@ Documents public/private Operation Shield expansion, additional LPR/PTZ deployme
 
 Official program page.
 
-Documents the difference between camera registration and direct camera integration.
+Documents the two participation levels: camera registration and direct camera integration.
 
 * https://connectatlanta.org/
 
@@ -249,9 +261,27 @@ Explicitly states that registration does not provide APD access to the live vide
 
 ### Camera Integration
 
-Documents direct camera sharing through Axon FususCORE and owner-controlled sharing settings.
+Documents direct camera sharing through Axon FususCORE, owner-controlled sharing settings, and the CORE Elite AI features advertised through the program.
 
 * https://connectatlanta.org/camera-integration/
+
+### City of Atlanta - 2022 Public Safety Update
+
+City report documenting Connect Atlanta's first-year snapshot of 13,403 integrated cameras and 7,679 registered cameras.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/58144/638112110198500000
+
+### City of Atlanta - 2022 Accountability Report
+
+City report documenting Fusus implementation in January 2022, earlier camera counts, Atlanta Public Schools integration, and the City's camera-integration goals.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/58351/638130982526330000
+
+### City of Atlanta - FY2023 Proposed Budget
+
+City budget record documenting Fusus implementation in January 2022 and an earlier snapshot of integrated and registered cameras.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/55234
 
 ---
 
@@ -538,6 +568,28 @@ Lists acceptable mechanisms for collecting and reporting real-time traffic infor
 Interstate highway coverage requirements.
 
 * https://www.law.cornell.edu/cfr/text/23/511.311
+
+---
+
+## Federal Agencies / Atlanta Federal Programs
+
+### TSA Capital Investment Plan FY2024-2028
+
+Documents CAT/CAT-2 biometric checkpoint systems and identifies Hartsfield-Jackson Atlanta International Airport in TSA biometric checkpoint work.
+
+* https://www.tsa.gov/sites/default/files/tsa-capital-investment-plan-fy-2024-2028.pdf
+
+### City of Atlanta - Office of Emergency Preparedness
+
+Current City page identifying Securing the Cities as an Atlanta emergency-preparedness responsibility coordinated with local, state, and federal agencies.
+
+* https://www.atlantaga.gov/government/mayor-s-office/executive-offices/office-of-emergency-preparedness
+
+### DHS - Securing the Cities Implementation Plan
+
+Federal implementation plan describing the Securing the Cities regional radiological/nuclear detection model.
+
+* https://www.dhs.gov/sites/default/files/2022-12/CWMD%20-%20Securing%20the%20Cities%20implementation%20Plan.pdf
 
 ---
 
