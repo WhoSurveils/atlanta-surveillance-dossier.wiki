@@ -215,4 +215,66 @@ Private security organizations have also been connected into Atlanta's broader p
 
 ### City of Atlanta - 2011 VIC opening
 
-Documents C
+Documents City, Midtown Alliance, and other private cameras integrated into the Video Integration Center.
+
+* https://www.atlantaga.gov/Home/Components/News/News/893/672?arch=1&npage=138
+
+### City of Atlanta - 2020 VIC Administrative Order
+
+Documents limited City access to real-time private surveillance imagery through MOUs and orders a review of all outstanding VIC integration agreements.
+
+* https://citycouncil.atlantaga.gov/home/showpublisheddocument/4770/637395915133670000
+* https://www.atlantaga.gov/Home/Components/News/News/13468/672?npage=2
+
+### Connect Atlanta - Home
+
+Defines camera registration and direct camera integration.
+
+* https://connectatlanta.org/
+
+### Connect Atlanta - Camera Registry
+
+Documents APD-only access to the camera registry and confirms registration does not provide live video access.
+
+* https://connectatlanta.org/camera-registration/
+
+### City of Atlanta 311 - Fusus / Connect Atlanta
+
+Documents APD implementation of Fusus, evidence requests, Evidence.com, and private camera integration.
+
+* https://coa311.powerappsportals.us/en-US/knowledgearticle/?code=KB0014062
+
+### 23-O-1402
+
+Establishes the Security Camera Integration Readiness Requirement for qualifying new construction of 100,000 square feet or more.
+
+* https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/10376/1244986/pdf
+* https://library.municode.com/ga/atlanta/codes/code_of_ordinances?nodeId=PTIIICOORANDECO_APXBELCOAM
+
+### Buckhead Security Plan
+
+Documents private-camera integration, PTZ/LPR expansion, Fusus / Connect Atlanta, maintenance, and VIC staffing.
+
+* https://citycouncil.atlantaga.gov/home/showpublisheddocument/8977/637814150019670000
+
+See: [[Sources of Interest]]
+
+## Open leads
+
+* Current list of integrated private organizations
+* Current number of registered cameras
+* Current number of live integrated cameras
+* Current FususCORE deployments
+* Current private-camera MOUs
+* Current standard MOU language
+* Current retention requirements
+* Current audit/access controls
+* Whether private owners can see access logs
+* Which agencies can view privately integrated feeds
+* Current Midtown Alliance integration
+* Current Buckhead integrations
+* Apartment / multifamily participation
+* Major retail and shopping-center integrations
+* Large commercial properties covered by 23-O-1402
+* Number of buildings constructed under 23-O-1402
+* Number of those buildings later connected to the VIC
