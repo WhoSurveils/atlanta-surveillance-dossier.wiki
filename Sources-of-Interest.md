@@ -1,6 +1,6 @@
 # Verified Sources
 
-> All sources verified against the live Atlanta wiki as of 9/19/2026. Reconciled again after the Metro Atlanta Surveillance Integration, Atlanta Regional ITS, Atlanta UASI, GISAC, and Federal and Regional Integration pages went live.
+> Reconciled against the live Atlanta wiki as of 9/19/2026, including the vendor and hardware pages published after the prior source-index update.
 
 Source index for the Atlanta wiki. Sources are grouped by the agency, organization, system, or vendor that produced them. A source only needs to appear here once even when it supports multiple wiki pages.
 
@@ -176,6 +176,42 @@ APD record documenting the September 2026 review of Flock and surveillance-camer
 
 ---
 
+### FY2026 Public Safety / Axon Body 4 - City Council mirror
+
+City Council-hosted FY2026 public-safety material used by the live Hardware Inventory page to document APD's transition to Axon Body 4 and 1,766 deployed units.
+
+* https://citycouncil.atlantaga.gov/home/showpublisheddocument/17219/638815256364030000
+
+### 2022 Annual Report - Connect Atlanta camera counts
+
+City annual report used by the live Cameras page for the dated 13,403 integrated / 7,679 registered camera snapshot.
+
+* https://www.atlantaga.gov/home/showpublisheddocument/58136/638108548995300000
+
+### 2021 ShotSpotter Pilot
+
+Primary City announcement for the second ShotSpotter pilot, documenting the APD/APF partnership, three-month test, five-mile Westside corridor, no-cost trial, Operation Shield relationship, and alert functions.
+
+* https://www.atlantaga.gov/Home/Components/News/News/13721/672?arch=1&npage=40
+
+### APD 2018 Annual Report - ShotSpotter
+
+Documents the original five-square-mile ShotSpotter gunfire-detection pilot.
+
+* https://www.atlantapd.org/home/showpublisheddocument/2759/636966277191030000
+
+### FY2020 Budget / Program Results - ShotSpotter
+
+City material documenting the ShotSpotter pilot with Georgia Power and the Atlanta Police Foundation.
+
+* https://www.atlantaga.gov/home/showdocument?id=40787
+
+### APD July 21, 2022 ShotSpotter incident
+
+Primary APD incident notice documenting officers responding to a ShotSpotter-generated call.
+
+* https://www.atlantapd.org/Home/Components/News/News/2890/71?arch=1&npage=117&selcat=11
+
 ## Atlanta Police Foundation
 
 ### Operation Shield
@@ -240,6 +276,18 @@ Documents PTZ/LPR expansion, private-camera integration through Fusus / Connect 
 * https://sites.google.com/atlantapolicefoundation.org/the-buckhead-security-plan/plan-details
 
 ---
+
+### Buckhead Security Plan - June 2021 Update
+
+Historical APF update documenting 14 LPR cameras and 14 street-surveillance cameras added after implementation of the Buckhead Security Plan.
+
+* https://sites.google.com/atlantapolicefoundation.org/june21bspupdate/home
+
+### Operation Shield - Shot Spotter
+
+Current APF page identifying ShotSpotter / gunshot detection in the Operation Shield history while stating that APF does not currently deploy gunshot-detection devices through private funding.
+
+* https://sites.google.com/atlantapolicefoundation.org/operation-shield/shot-spotter
 
 ## Connect Atlanta / Private Camera Networks
 
@@ -389,6 +437,60 @@ Documents high-definition security cameras on MARTA's replacement buses.
 * https://itsmarta.com/marta-rolls-out-new-buses.aspx
 
 ---
+
+### 2026 - Axon contract modification / Board approval
+
+April 2026 Board minutes supporting the live Axon page's current Axon body-camera, storage, accessories, term, and contract-authorization record.
+
+* https://itsmarta.com/uploadedFiles/More/Board_of_Directors/Approved%20Minutes%20Board%2004092026.pdf
+
+### 2025 - Genetec Security System
+
+MARTA material documenting the Genetec system's live monitoring, playback, camera-feed management, remote-site monitoring, and RTCC support.
+
+* https://itsmarta.com/uploadedFiles/More/Board_of_Directors/Summary%20OPSS%2005222025.pdf
+
+### 2025 - Genetec CCTV maintenance / Signet
+
+Board material documenting IFB B50578A and the $474,958.65 Signet Electronic Systems award for Genetec CCTV software maintenance, support, and licensing.
+
+* https://itsmarta.com/uploadedFiles/More/Board_of_Directors/Summary%20Board%2006122025.pdf
+
+### 2017 MARTOC - Genetec software
+
+Historical procurement record documenting Convergint Technologies / Genetec Software.
+
+* https://itsmarta.com/uploadedfiles/More/About_MARTA/2017-MARTOC-Encrypted-Report.pdf
+
+### May 2026 Camera Software Upgrade
+
+Documents 54 camera connectors, 848 camera views, targeted stations, analytics capabilities, and RTCC / Mobile Command / field use.
+
+* https://itsmarta.com/uploadedFiles/More/Board_of_Directors/Approved%20Minutes%20Work%20Session%2005142026.pdf
+
+### Parking Upgrade Fact Sheet
+
+Documents the nine LPR-equipped MARTA rail-station parking locations.
+
+* https://itsmarta.com/uploadedFiles/More/MARTA_2040/State-of-Good-Repair_Projects/APARC_FactSheet_v2.pdf
+
+### 2022 APARC Procurement
+
+Documents license plate recognition as a design requirement of MARTA's automated parking system.
+
+* https://www.itsmarta.com/uploadedFiles/More/Board_of_Directors/Approved%20BMC%20Minutes%2002242022.pdf
+
+### August 2026 Parking Update
+
+Documents continued operation of license-plate readers in upgraded parking facilities.
+
+* https://itsmarta.com/marta-increase-long-term-parking-rates.aspx
+
+### MARTA Police Special Operations
+
+Documents the Mobile Command Vehicle's emergency, command, intelligence, and backup communications-center roles.
+
+* https://www.itsmarta.com/uploadedFiles/More/About_MARTA/MPD%20Special%20Operations%20Presentation.pdf
 
 ## GDOT / Atlanta Regional ITS
 
@@ -639,6 +741,30 @@ Vendor terminology reference retained from the original Sources of Interest page
 
 ---
 
+### Atlanta Public Safety Training Center
+
+2025 Axis case study documenting cameras, thermal imaging, security radar, network video intercoms, access control, Axon Fusus, the campus Security Operations Center, NextGen Security, mobile officer access, and mutual-aid sharing capability.
+
+* https://www.axis.com/customer-story/campus-security-public-safety-training-center
+
+### Unity Place
+
+Axis case study documenting the APF recruit-housing security deployment, Compass Security Solutions, Fusus integration, cameras, analytics, and access control.
+
+* https://www.axis.com/customer-story/atlanta-unity-place
+
+### Unity Place press release
+
+Axis newsroom release documenting 25 Axis network cameras and Compass Security Solutions as integrator at Unity Place.
+
+* https://newsroom.axis.com/en-us/press-release/security-safe-residence
+
+### AXIS Q60 Series
+
+Current manufacturer reference for the Q60 PTZ family used in the historical Operation Shield deployment.
+
+* https://www.axis.com/products/axis-q60-series
+
 ## Axon
 
 ### Axon acquisition of Fusus
@@ -652,6 +778,116 @@ Axon's February 1, 2024 announcement that it acquired Fusus.
 Axon reporting describing Fusus integration of CCTV, body cameras, ALPR, drones, and other sensors and reporting deployment across more than 2,000 agencies.
 
 * https://investor.axon.com/2025-02-25-Axon-2024-revenue-grows-33-to-2-1-billion-third-consecutive-year-of-30-annual-growth
+
+---
+
+### Axon SEC filing - Fusus acquisition
+
+Axon filing used by the live Fusus and Axon pages to document the January 31, 2024 acquisition date, Axon's prior 20.3% stake, acquisition of the remaining 79.7%, and approximately $241.3 million in incremental consideration.
+
+* https://investor.axon.com/sec-filings?action=view&filer=Ticker%3AAXON&item=953913&pagetemplate=basic
+
+## Flock Safety
+
+### LPR Policy
+
+Current vendor policy used by the live Flock Safety page for collected LPR fields, vendor-default retention, cloud transfer, and general access/accuracy terms.
+
+* https://www.flocksafety.com/legal/lpr-policy
+
+### Evidence Policy
+
+Current vendor evidence and retention policy.
+
+* https://www.flocksafety.com/legal/flock-evidence-policy
+
+### Flock Falcon
+
+Vendor product reference for Falcon LPR capabilities. Used as a product reference only; Atlanta's exact APD Flock model remains unverified.
+
+* https://www.flocksafety.com/blog/lpr-for-police-provides-community-wide-coverage-flock-safety-falcon
+
+---
+
+## Genetec
+
+### Security Center
+
+Current manufacturer documentation for Genetec's unified physical-security platform.
+
+* https://www.genetec.com/products/unified-security/security-center
+
+### AutoVu
+
+Current manufacturer documentation for the AutoVu ALPR platform.
+
+* https://www.genetec.com/products/unified-security/autovu
+
+### AutoVu SharpV
+
+Current SharpV hardware specifications and analytics. Used as a product reference; it does not establish the exact hardware revision on Atlanta trailers.
+
+* https://resources.genetec.com/i/911011-autovu-sharpv
+
+---
+
+## Compass Security Solutions
+
+### Compass Security Solutions
+
+Current company site documenting the integrator/manufacturer.
+
+* https://www.compasssecuritysolutions.com/
+
+### Company
+
+Documents company history, integration capabilities, Conyers facility, Georgia manufacturing, and technology partners.
+
+* https://www.compasssecuritysolutions.com/company
+
+### Law Enforcement / Government
+
+Documents CMS-700, CMS-1000, MARC systems, law-enforcement use cases, APD material, and current technology partners.
+
+* https://www.compasssecuritysolutions.com/law-enforcementgovernment-1
+
+### Products
+
+Current product documentation for CMS-700, CMS-1000, MARC systems, covert-camera units, and built-in Axon Fusus capability.
+
+* https://www.compasssecuritysolutions.com/products-1
+
+---
+
+## SoundThinking / ShotSpotter
+
+### ShotSpotter
+
+Current manufacturer explanation of ShotSpotter architecture and operating model. Used to explain current product capability, not to prove a current Atlanta deployment.
+
+* https://www.soundthinking.com/law-enforcement/leading-gunshot-detection-system/
+
+### ShotSpotter → SoundThinking corporate name change
+
+Documents the 2023 corporate rebrand while retaining the ShotSpotter product name.
+
+* https://www.soundthinking.com/blog/shotspotter-is-now-soundthinking/
+
+---
+
+## Open Records / Secondary Reporting
+
+### APD ShotSpotter open-records response - MuckRock
+
+Repository for APD's response stating that the original ShotSpotter demonstration operated from 2018-2020, ended in 2020, and was not extended after APD reviewed the analytical results. Also contains the pilot-decision memo and 2018-2020 call data.
+
+* https://www.muckrock.com/foi/atlanta-325/shotspotter-contract-and-amendments-atlanta-police-department-119060/
+
+### Atlanta News First - 2024 ShotSpotter status
+
+Secondary report quoting APD as saying it had chosen not to adopt ShotSpotter at that time because it did not fit the department's current budget.
+
+* https://www.atlantanewsfirst.com/2024/02/21/doraville-police-install-gunfire-detection-devices-combat-gun-violence/
 
 ---
 
@@ -924,7 +1160,7 @@ Interstate highway coverage requirements.
 
 ## Live Wiki Audit Note
 
-As of 9/19/2026, GitHub's `_pages` listing shows 18 pages, but additional newer wiki pages are directly live even though they have not yet appeared in that index. This source index has been reconciled against the directly accessible live pages, including Metro Atlanta Surveillance Integration, Atlanta Regional ITS, Atlanta UASI, GISAC, and Federal and Regional Integration.
+As of 9/19/2026, the live wiki sidebar on the newly published pages reports 35 pages, while GitHub's `_pages` view still exposes only 18 entries. Directly accessible pages beyond that index were therefore checked individually. This update reconciles the source index against the live vendor and hardware pages including Fusus, Axon, Flock Safety, Axis Communications, Genetec, Compass Security Solutions, Hardware Inventory, Cameras, License Plate Readers, Mobile Surveillance Trailers, Audio and Gunshot Detection, and Network and Cellular Hardware.
 
 The following distinctions are maintained throughout the wiki:
 
@@ -938,6 +1174,9 @@ The following distinctions are maintained throughout the wiki:
 ---
 
 ## Notes
+
+The live `Network and Cellular Hardware` page currently renders source headings without URL bullets in its Sources section. The corresponding URLs remain represented in this index from the same live page's cited body/source trail and the already-established source set. The page itself should be corrected separately so its Sources section includes the actual links.
+
 
 Vendor material is used to identify documented hardware, deployments, integrators, and product capabilities. Vendor claims stay attributed to the vendor.
 
