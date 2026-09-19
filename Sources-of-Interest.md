@@ -1,4 +1,4 @@
-erified Sources
+Verified Sources
 
 All sources verified as of 9/19/2026.
 
