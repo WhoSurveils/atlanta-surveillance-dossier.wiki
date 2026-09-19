@@ -1,7 +1,5 @@
 # Verified Sources
 
-> Reconciled against the live Atlanta wiki as of 9/19/2026, including the vendor and hardware pages published after the prior source-index update.
-
 Source index for the Atlanta wiki. Sources are grouped by the agency, organization, system, or vendor that produced them. A source only needs to appear here once even when it supports multiple wiki pages.
 
 ---
@@ -1156,32 +1154,3 @@ Interstate highway coverage requirements.
 
 * https://www.law.cornell.edu/cfr/text/23/511.311
 
----
-
-## Live Wiki Audit Note
-
-As of 9/19/2026, the live wiki sidebar on the newly published pages reports 35 pages, while GitHub's `_pages` view still exposes only 18 entries. Directly accessible pages beyond that index were therefore checked individually. This update reconciles the source index against the live vendor and hardware pages including Fusus, Axon, Flock Safety, Axis Communications, Genetec, Compass Security Solutions, Hardware Inventory, Cameras, License Plate Readers, Mobile Surveillance Trailers, Audio and Gunshot Detection, and Network and Cellular Hardware.
-
-The following distinctions are maintained throughout the wiki:
-
-* registered camera does not mean live camera integration
-* a vendor capability does not prove that capability is enabled on every Atlanta deployment
-* a regional architecture interface may be planned rather than active
-* federal funding does not by itself establish federal operational access
-* event-specific joint access does not establish permanent access
-* budget authority is not the same as actual expenditure
-
----
-
-## Notes
-
-The live `Network and Cellular Hardware` page currently renders source headings without URL bullets in its Sources section. The corresponding URLs remain represented in this index from the same live page's cited body/source trail and the already-established source set. The page itself should be corrected separately so its Sources section includes the actual links.
-
-
-Vendor material is used to identify documented hardware, deployments, integrators, and product capabilities. Vendor claims stay attributed to the vendor.
-
-Historical camera counts stay tied to the date and source that reported them.
-
-Regional ITS architecture contains both existing and planned connections. A listed interface alone does not prove a current live connection.
-
-Federal funding, federal interoperability requirements, and federal access are separate facts and are documented separately.
