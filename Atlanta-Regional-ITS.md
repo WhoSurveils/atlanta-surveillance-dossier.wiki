@@ -251,7 +251,7 @@ One documented architecture flow connects:
 * GDOT TMC
 * traveler-information systems
 
-This is separate from the airport's biometric systems documented at [[Hartsfield-Jackson Biometrics]].
+This is separate from the airport's biometric systems documented at [[Hartsfield‐Jackson Biometrics]].
 
 ## Georgia 511
 
