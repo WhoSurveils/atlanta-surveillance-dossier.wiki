@@ -190,6 +190,7 @@ GDOT operates Georgia 511 as the public traveler-information side of the network
 GDOT also exposes roadway camera information through public-facing systems.
 
 GDOT maintains a GIS layer specifically identified as **CCTV Camera**.
+<img width="465" height="512" alt="image" src="https://github.com/user-attachments/assets/d779ca89-c592-49e0-bb89-bd2d548660cc" />
 
 ## Road weather sensors
 
