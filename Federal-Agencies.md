@@ -20,7 +20,7 @@ CBP currently lists ATL as supporting:
 
 CBP uses facial comparison to match a traveler's live image against existing government travel or identity records.
 
-See: [[Hartsfield-Jackson Biometrics]]
+See: [[Hartsfield‐Jackson Biometrics]]
 
 ## Biometric exit
 
