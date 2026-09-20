@@ -4,115 +4,675 @@
 
 This wiki is a simple face for some of the research done for the **Who Surveils? - Atlanta Surveillance Dossier**.
 
-The project surfaces Atlanta's public/private surveillance ecosystem using open source, auditable records with the goal of being 100% reproducible.
+The project surfaces Atlanta's public/private surveillance ecosystem using open-source, auditable records with the goal of being reproducible.
 
-It is not limited to cameras. We are looking at govt bodies, police programs, private foundations, vendors, integrators, legislation, funding, equipment/hardware, and documented relationships.
+It is not limited to cameras.
 
-## Start here
+We are looking at:
 
-> WIP - still getting everything together.
+* government bodies
+* police and public-safety programs
+* private foundations
+* vendors
+* integrators
+* legislation
+* contracts
+* funding
+* equipment and hardware
+* regional and federal connections
+* documented access and information-sharing relationships
 
-### Who is surveilling
+The central question is simple:
 
-* [[Atlanta Police Department]]
-* [[Atlanta Police Foundation]]
-* [[MARTA Police Department]]
-* [[Georgia Department of Transportation]]
-* [[Fulton County]]
-* [[Private Camera Networks]]
-* [[Federal Agencies]]
+**Who surveils?**
 
-### Systems
+---
 
-* [[Operation Shield]]
-* [[Video Integration Center]]
-* [[Connect Atlanta]]
-* [[Axon Fusus]]
-* [[Flock Safety and LPR]]
-* [[MARTA Surveillance Network]]
-* [[GDOT NaviGAtor]]
-* [[Hartsfield‐Jackson Biometrics]]
-* [[Securing the Cities]]
+# Start here
 
-### Regional + federal
+For the quickest overview:
 
-* [[Metro Atlanta Surveillance Integration]]
-* [[Atlanta Regional ITS]]
-* [[Atlanta UASI]]
-* [[GISAC]]
-* [[Federal and Regional Integration]]
+1. [[Atlanta Police Department]]
+2. [[Operation Shield]]
+3. [[Video Integration Center]]
+4. [[Connect Atlanta]]
+5. [[Axon Fusus]]
+6. [[Flock Safety and LPR]]
+7. [[MARTA Surveillance Network]]
+8. [[Metro Atlanta Surveillance Integration]]
+9. [[Federal and Regional Integration]]
+10. [[Relationships]]
+11. [[Timeline]]
 
-### Vendors + integrators
+For the evidence behind the project:
 
-* [[Axon]]
-* [[Fusus]]
-* [[Flock Safety]]
-* [[Axis Communications]]
-* [[Genetec]]
-* [[Compass Security Solutions]]
-
-### Hardware
-
-* [[Hardware Inventory]]
-* [[Cameras]]
-* [[License Plate Readers]]
-* [[Mobile Surveillance Trailers]]
-* [[Audio and Gunshot Detection]]
-* [[Network and Cellular Hardware]]
-
-### Laws + money
-
-* [[Surveillance Legislation]]
-* [[Procurement and Contracts]]
-* [[Funding and Donations]]
-* [[Votes]]
-
-### Research
-
-* [[Timeline]]
-* [[People and Organizations]]
-* [[Relationships]]
 * [[Sources of Interest]]
-* [[Open Leads]]
 * [[Boundaries]]
+* [[Open Leads]]
 
-## Rules
+---
 
-A contract, donation, board seat, campaign contribution, employment relationship, vendor relationship, tech integration, procurement, or legislative vote should be seen as exactly what it is.
+# Who is surveilling?
 
-**NONE OF THOSE FACTS ALONE PROVE WRONGDOING OR A CONFLICT OF INTEREST.**
+## [[Atlanta Police Department]]
 
-Following the relationships still matters. Connections and coincidences can be documented and followed as leads, but they do not become claims until the records support them.
+Primary City law-enforcement surveillance operator.
 
-## Common Intelligence Picture
+Documented systems include:
 
-Current data supports:
+* Operation Shield
+* Video Integration Center
+* Connect Atlanta
+* Axon Fusus
+* Flock LPR
+* body-worn cameras
+* mobile surveillance trailers
 
-* [[Operation Shield]] dates to 2007 and was built around an APD / Atlanta Police Foundation public-private surveillance partnership.
-* Axis documents the initial downtown deployment as **17 AXIS Q60 PTZ Series cameras** feeding the [[Video Integration Center]].
-* The City opened the Video Integration Center in 2011 for centralized monitoring of public and private camera feeds.
-* [[Connect Atlanta]] uses [[Axon Fusus]] for camera registration, evidence requests, and voluntary live camera integration.
-* **21-R-3299** documents a City / APD / APF / Flock relationship through donated electronic access to [[Flock Safety and LPR]].
-* **23-O-1346** requires video surveillance systems at Atlanta service stations.
-* **23-O-1402** created a security camera integration readiness requirement for qualifying new commercial construction over 100,000 sq. ft.
-* **23-O-1606** requires surveillance cameras bought for City parks and other City facilities to be compatible with APD's video surveillance specifications.
-* APF / APD mobile surveillance trailers are documented with Axis PTZ cameras, Genetec AutoVu SharpV ALPR, Axis network audio, and solar power.
-* Axon acquired Fusus in 2024.
-* Regional records document Fusus use and information sharing outside the City of Atlanta.
-* GDOT operates a separate regional traffic monitoring network through [[GDOT NaviGAtor]].
+## [[Atlanta Police Foundation]]
 
-## Boundaries
+Private nonprofit that funds, coordinates, and supports major portions of Atlanta's police-surveillance infrastructure.
 
-Data in this wiki is split between verified facts and leads.
+APF is a documented partner in:
 
-Exact current Flock camera models, LTE/cellular gateway models, complete roll call votes, campaign finance relationships, current camera counts, current access permissions, and undocumented integrations will not be stated as fact unless exact documentation supports them.
+* Operation Shield
+* VIC
+* Flock expansion
+* mobile surveillance trailers
+* Connect Radio
+* private sponsorship
 
-Historical records stay dated.
+APF and APD are separate entities.
 
-A camera being registered does not mean police have live access to it.
+## [[MARTA Police Department]]
 
-A vendor selling equipment does not mean the vendor operates the surveillance system.
+Operates transit public-safety systems including:
 
-A technical interface does not automatically prove current access.
+* 12,000+ camera network
+* Real-Time Crime Center
+* Genetec
+* Axon Fusus
+* Flock LPR
+* body cameras
+* parking LPR
+* mobile command infrastructure
 
-A grant or federal funding source does not automatically prove federal access.
+## [[Georgia Department of Transportation]]
+
+Operates transportation surveillance and sensor infrastructure including:
+
+* NaviGAtor
+* roadway CCTV
+* video detection
+* traffic sensors
+* Transportation Management Center
+
+GDOT transportation systems should not automatically be treated as police surveillance.
+
+## [[Fulton County]]
+
+Separate county surveillance environment including documented:
+
+* Fusus
+* Real-Time Crime Center technology
+* Flock Falcon
+* mobile LPR
+* Axon Air
+
+## [[Private Camera Networks]]
+
+Private cameras enter Atlanta's surveillance environment through several different mechanisms.
+
+Registration, integration, ownership, and police access are separate relationships.
+
+## [[Federal Agencies]]
+
+Documents direct federal systems and documented federal involvement in Atlanta, including:
+
+* CBP
+* TSA
+* FBI
+* DHS/CWMD
+
+Federal participation does not mean every federal agency has unrestricted access to local surveillance systems.
+
+---
+
+# Core systems
+
+## [[Operation Shield]]
+
+Atlanta's long-running citywide police camera and communications program.
+
+Operation Shield was launched in 2007 as an APD/APF initiative.
+
+## [[Video Integration Center]]
+
+APD's centralized surveillance-monitoring environment.
+
+The first phase of the current documented VIC was publicly unveiled in 2011.
+
+## [[Connect Atlanta]]
+
+Atlanta's current public/private camera participation program.
+
+Separates:
+
+* camera registration
+* direct camera integration
+
+## [[Axon Fusus]]
+
+Current real-time operations/integration platform used by APD and other Atlanta-area agencies.
+
+## [[Flock Safety and LPR]]
+
+Atlanta Police Department's documented Flock license plate reader environment.
+
+## [[MARTA Surveillance Network]]
+
+MARTA's separate transit surveillance ecosystem.
+
+## [[GDOT NaviGAtor]]
+
+GDOT's regional traffic-management and roadway-camera environment.
+
+## [[Hartsfield‐Jackson Biometrics]]
+
+Documents separate biometric identity systems operated or provided by:
+
+* CBP
+* TSA
+* CLEAR
+* airline/airport partners
+
+## [[Securing the Cities]]
+
+DHS/CWMD-funded regional radiological/nuclear detection program coordinated through Atlanta.
+
+---
+
+# Regional + federal integration
+
+## [[Metro Atlanta Surveillance Integration]]
+
+Maps the documented connections among:
+
+* Atlanta
+* Fulton
+* MARTA
+* neighboring jurisdictions
+* Fusus deployments
+* regional mutual aid
+* event operations
+
+There is no evidence supporting a description of all Metro Atlanta surveillance as one single unrestricted network.
+
+## [[Atlanta Regional ITS]]
+
+Documents Atlanta's regional transportation-system architecture, interfaces, CCTV, sensors, fiber, and interoperability.
+
+## [[Atlanta UASI]]
+
+Regional Homeland Security grant/governance structure covering:
+
+* Atlanta
+* Clayton
+* Cobb
+* DeKalb
+* Fulton
+* Gwinnett
+
+Surveillance-related projects include Fusus, video sharing, communications, and command infrastructure.
+
+## [[GISAC]]
+
+Georgia's state fusion center, operated by GBI.
+
+Primarily an intelligence and information-sharing environment.
+
+## [[Federal and Regional Integration]]
+
+Separates:
+
+* direct federal systems
+* federal grants
+* intelligence sharing
+* transportation interoperability
+* event-specific joint operations
+
+Federal funding or interoperability does not by itself establish federal access.
+
+---
+
+# Vendors + integrators
+
+## [[Axon]]
+
+Documented Atlanta-area products include:
+
+* body cameras
+* Evidence.com
+* Fusus
+* TASER
+* Signal Sidearm
+* Axon Air
+
+## [[Fusus]]
+
+Originally an independent Georgia-area real-time operations company.
+
+Acquired by Axon in 2024.
+
+## [[Flock Safety]]
+
+Documented LPR vendor for:
+
+* APD
+* MARTA
+* Fulton County Sheriff
+
+## [[Axis Communications]]
+
+Major documented camera/security-hardware vendor in Atlanta.
+
+Deployments include:
+
+* Operation Shield
+* Connect Atlanta
+* mobile surveillance trailers
+* Unity Place
+* Public Safety Training Center
+* MARTA
+
+## [[Genetec]]
+
+Documented roles include:
+
+* historical Operation Shield integration
+* AutoVu SharpV LPR
+* MARTA CCTV/video management
+
+## [[Compass Security Solutions]]
+
+Georgia surveillance-system integrator and manufacturer.
+
+Documented Atlanta deployments include:
+
+* APD/APF mobile surveillance trailers
+* Unity Place
+
+---
+
+# Hardware
+
+## [[Hardware Inventory]]
+
+Model-by-model index of confirmed hardware and unresolved devices.
+
+## [[Cameras]]
+
+Fixed, mobile, private, transit, roadway, airport, and facility surveillance cameras.
+
+## [[License Plate Readers]]
+
+Tracks separate LPR systems operated by:
+
+* APD
+* MARTA
+* Fulton County
+* mobile surveillance systems
+
+## [[Mobile Surveillance Trailers]]
+
+Compass-built APD/APF platforms combining:
+
+* Axis cameras
+* Genetec AutoVu
+* network audio
+* Fusus
+* wireless communications
+* solar/battery power
+
+## [[Audio and Gunshot Detection]]
+
+Separates:
+
+* ShotSpotter acoustic gunshot detection
+* Axis network audio
+* other audio/communications technologies
+
+## [[Network and Cellular Hardware]]
+
+Connectivity layer behind the surveillance environment:
+
+* fiber
+* cellular
+* wireless
+* public-safety radio
+* satellite
+* FususCORE
+* related communications hardware
+
+---
+
+# Laws + money
+
+## [[Surveillance Legislation]]
+
+Atlanta ordinances and resolutions that:
+
+* authorize
+* fund
+* require
+* regulate
+* constrain
+
+surveillance systems.
+
+## [[Procurement and Contracts]]
+
+Tracks:
+
+* contracts
+* cooperative purchases
+* donations
+* support agreements
+* budget authority
+* grants
+
+## [[Funding and Donations]]
+
+Separates:
+
+* City funding
+* federal grants
+* APF fundraising
+* private donations
+* sponsorship
+* regional grants
+
+Funding does not establish access.
+
+## [[Votes]]
+
+Records surveillance-related legislative outcomes and roll calls where verified.
+
+A vote establishes legislative action, not motive.
+
+---
+
+# Research
+
+## [[Timeline]]
+
+Chronology of major Atlanta surveillance deployments, integrations, contracts, legislation, funding, and access relationships.
+
+## [[People and Organizations]]
+
+Index of documented:
+
+* operators
+* officials
+* funders
+* vendors
+* integrators
+* regional/federal organizations
+
+## [[Relationships]]
+
+Maps documented links using exact verbs such as:
+
+* operates
+* owns
+* funds
+* provides
+* integrates
+* shares
+* procures
+* has access
+
+## [[Sources of Interest]]
+
+Source ledger for the records used across the wiki.
+
+## [[Open Leads]]
+
+Research queue for questions that are not yet proven.
+
+## [[Boundaries]]
+
+Defines what the evidence supports and what should not be inferred.
+
+Read this page before drawing conclusions from relationships in the dossier.
+
+---
+
+# Common Intelligence Picture
+
+Current evidence supports the following high-level picture.
+
+## Operation Shield
+
+Atlanta Police Department and Atlanta Police Foundation have operated Operation Shield as a public/private surveillance initiative since 2007.
+
+The City later centralized camera monitoring through the Video Integration Center.
+
+## Public + private cameras
+
+Atlanta's surveillance environment includes both:
+
+* government-owned cameras
+* voluntarily participating private cameras
+
+Connect Atlanta distinguishes between:
+
+* registered cameras
+* live integrated cameras
+
+Those should never be counted as the same thing.
+
+## Fusus
+
+Fusus became the principal modern integration layer behind Connect Atlanta.
+
+Axon acquired Fusus in 2024.
+
+Fusus is also documented in:
+
+* Fulton County
+* MARTA
+* Clayton County
+* DeKalb County
+* Gwinnett County regional funding/projects
+
+Separate deployments do not automatically mean unrestricted mutual access.
+
+## Flock
+
+Atlanta City Council authorized APD to receive electronic access to Flock LPR cameras through the APF/Flock relationship in 2021.
+
+MARTA and Fulton County also have separate documented Flock relationships.
+
+They should not automatically be described as one shared LPR database.
+
+## MARTA
+
+MARTA operates its own large surveillance environment.
+
+Its systems include:
+
+* CCTV
+* Genetec
+* Flock
+* Axon body cameras
+* Axon Fusus
+* parking LPR
+* drones and mobile-command technology
+
+## Regional integration
+
+Metro Atlanta has multiple mechanisms for regional information sharing:
+
+* Fusus
+* UASI
+* GISAC
+* Joint Operations Centers
+* regional ITS
+* mutual-aid arrangements
+
+The evidence does not establish one single unrestricted regional surveillance network.
+
+## Federal involvement
+
+Federal involvement includes:
+
+* CBP/TSA biometric systems at ATL
+* DHS grant programs
+* GISAC/fusion-center relationships
+* FBI participation in documented joint operations
+* federal transportation interoperability requirements
+
+Federal involvement or funding does not by itself establish permanent federal access to local camera systems.
+
+---
+
+# Rules
+
+## Evidence first
+
+Claims should be traceable to a source.
+
+## Exact relationships
+
+If the evidence says:
+
+**funds**
+
+do not write:
+
+**operates**
+
+If it says:
+
+**provides**
+
+do not write:
+
+**has access**
+
+If it says:
+
+**integrates**
+
+do not assume:
+
+**owns**
+
+## Separate operators from vendors
+
+A company manufacturing or integrating surveillance technology is not automatically the surveillance operator.
+
+## Separate current from historical
+
+Historical counts, contracts, deployments, and leadership should remain dated.
+
+## Registration ≠ integration
+
+A registered private camera is not automatically live-accessible to police.
+
+## Capability ≠ deployment
+
+A vendor feature is not an Atlanta deployment unless Atlanta-specific evidence supports it.
+
+## Funding ≠ access
+
+Private, regional, state, or federal funding does not itself grant system access.
+
+## Interoperability ≠ access
+
+A technical interface or regional architecture does not prove an active connection or unrestricted sharing.
+
+## Budget authority ≠ actual spending
+
+Authorized amounts are not automatically final expenditures.
+
+## Proposed ≠ enacted
+
+Proposed legislation should remain identified as proposed until adopted.
+
+## Relationship ≠ wrongdoing
+
+A contract, donation, board seat, campaign contribution, employment relationship, vendor relationship, technical integration, or legislative vote should be documented for what it is.
+
+None of those facts alone proves:
+
+* wrongdoing
+* improper influence
+* conflict of interest
+* surveillance access
+* quid pro quo
+
+Connections are legitimate research leads.
+
+Conclusions require evidence.
+
+See: [[Boundaries]]
+
+---
+
+# Current research priorities
+
+High-value unresolved questions include:
+
+* current APD/Flock contract
+* APD Flock retention
+* APD outside-agency Flock access
+* current APD/Axon Fusus agreement
+* FususCORE inventory
+* APD Flock → Fusus integration
+* current APD camera inventory
+* current regional Fusus permissions
+* GISAC access relationships
+* federal standing access, if any
+* GDOT law-enforcement camera sharing
+* exact surveillance-network communications hardware
+
+See: [[Open Leads]]
+
+---
+
+# Reproduce the research
+
+Use:
+
+**[[Sources of Interest]]**
+
+to find the underlying records.
+
+Use:
+
+**[[Timeline]]**
+
+to establish when relationships occurred.
+
+Use:
+
+**[[Relationships]]**
+
+to see how entities connect.
+
+Use:
+
+**[[Open Leads]]**
+
+to see what is still unresolved.
+
+Use:
+
+**[[Boundaries]]**
+
+to understand what should and should not be inferred.
+
+---
+
+**Who Surveils? — Atlanta Surveillance Infrastructure**
