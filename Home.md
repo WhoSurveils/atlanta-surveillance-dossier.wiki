@@ -2,13 +2,17 @@
 
 > Who surveils Atlanta - and what organizations, tech, laws, funding, and integrations make it possible?
 
+<p align="center">
+  <img src="https://www.axis.com/sites/axis/files/styles/3_2_800_x_533/public/2023-06/IMG_4614_FususNew300_webcover.jpg.webp?h=a5d057f6&itok=bxgFLJ63" alt="Atlanta Video Integration Center / Connect Atlanta environment" width="760">
+</p>
+
+<p align="center"><sub><b>Atlanta's Video Integration Center / Connect Atlanta environment.</b> Image: Axis Communications, 2023 Atlanta customer story. <a href="https://www.axis.com/customer-story/connect-atlanta-fusus">Source</a>.</sub></p>
+
 This wiki is a simple face for some of the research done for the **Who Surveils? - Atlanta Surveillance Dossier**.
 
 The project surfaces Atlanta's public/private surveillance ecosystem using open-source, auditable records with the goal of being reproducible.
 
-It is not limited to cameras.
-
-We are looking at:
+It is not limited to cameras. We are looking at:
 
 * government bodies
 * police and public-safety programs
@@ -25,6 +29,37 @@ We are looking at:
 The central question is simple:
 
 **Who surveils?**
+
+---
+
+# Atlanta surveillance in practice
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://www.axis.com/sites/axis/files/styles/3_2_800_x_533/public/2023-06/IMG_4614_FususNew300_webcover.jpg.webp?h=a5d057f6&itok=bxgFLJ63" alt="Atlanta Video Integration Center" width="360"><br>
+<b>APD / Video Integration Center</b><br>
+<sub>Atlanta's public/private camera environment. <a href="https://www.axis.com/customer-story/connect-atlanta-fusus">Axis source</a>.</sub>
+</td>
+<td width="50%" align="center">
+<img src="https://itsmarta.com/uploadedImages/More/MARTA_Police/The_Department/Full-Scale2.jpg" alt="MARTA Police Mobile Command Center" width="360"><br>
+<b>MARTA Police Mobile Command Center</b><br>
+<sub>Official MARTA image. <a href="https://www.itsmarta.com/mpd-administration2.aspx">MARTA source</a>.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="https://www.dot.ga.gov/PublishingImages/Tiles/Programs/Resiliency/TMC.jpg" alt="Georgia DOT Traffic Management Center" width="360"><br>
+<b>GDOT Traffic Management Center</b><br>
+<sub>Official GDOT image of the TMC used to monitor roadway conditions and CCTV. <a href="https://www.dot.ga.gov/GDOT/Pages/Resiliency.aspx">GDOT source</a>.</sub>
+</td>
+<td width="50%" align="center">
+<img src="https://images.squarespace-cdn.com/content/v1/68065cebe2a0b761940680b8/3f31e066-6267-499c-808a-1cc3faf1b19b/Atlanta%2BPD%2BTrailer%2Bed1.jpg" alt="Atlanta Police mobile surveillance trailer" width="360"><br>
+<b>Atlanta Police mobile surveillance trailer</b><br>
+<sub>Actual Atlanta deployment shown by Compass Security Solutions. <a href="https://www.compasssecuritysolutions.com/">Compass source</a>.</sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -81,7 +116,7 @@ APF is a documented partner in:
 * Connect Radio
 * private sponsorship
 
-APF and APD are separate entities.
+**APF and APD are separate entities.**
 
 ## [[MARTA Police Department]]
 
@@ -155,7 +190,7 @@ The first phase of the current documented VIC was publicly unveiled in 2011.
 
 Atlanta's current public/private camera participation program.
 
-Separates:
+It separates:
 
 * camera registration
 * direct camera integration
@@ -164,9 +199,19 @@ Separates:
 
 Current real-time operations/integration platform used by APD and other Atlanta-area agencies.
 
+<p align="center">
+  <img src="https://www.axis.com/sites/axis/files/styles/4_3_800_x_600/public/2023-06/Fusus%20Core%20Pro_6-14-23_web.jpg.webp?h=4a9d1e17&itok=FShgcMtZ" alt="FususCORE Pro" width="360">
+</p>
+<p align="center"><sub><b>FususCORE Pro.</b> Image published in Axis's Atlanta Connect Atlanta case study. <a href="https://www.axis.com/customer-story/connect-atlanta-fusus">Source</a>.</sub></p>
+
 ## [[Flock Safety and LPR]]
 
 Atlanta Police Department's documented Flock license plate reader environment.
+
+<p align="center">
+  <img src="https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6a74f15bd0370bfb528e12fb_5b16d2d6186286d501d4d152c1cf1403_flock_lpr_image.webp" alt="Current Flock LPR product image" width="360">
+</p>
+<p align="center"><sub><b>Flock LPR product image.</b> This is illustrative: APD's exact current Flock hardware model remains unverified. <a href="https://www.flocksafety.com/products/license-plate-readers">Flock product source</a>.</sub></p>
 
 ## [[MARTA Surveillance Network]]
 
@@ -176,7 +221,7 @@ MARTA's separate transit surveillance ecosystem.
 
 GDOT's regional traffic-management and roadway-camera environment.
 
-## [[Hartsfield‐Jackson Biometrics]]
+## [[Hartsfield-Jackson Biometrics]]
 
 Documents separate biometric identity systems operated or provided by:
 
@@ -188,6 +233,39 @@ Documents separate biometric identity systems operated or provided by:
 ## [[Securing the Cities]]
 
 DHS/CWMD-funded regional radiological/nuclear detection program coordinated through Atlanta.
+
+---
+
+# Devices documented in Atlanta
+
+<table>
+<tr>
+<td width="33%" align="center">
+<img src="https://www.axis.com/sites/axis/files/styles/4_3_800_x_600/public/2020-02/q6075e_front_1907_1600px.png.webp?h=00546c34&itok=Br1cmeE0" alt="AXIS Q60 Series example camera" width="250"><br>
+<b>AXIS Q60 Series</b><br>
+<sub>Atlanta's original Operation Shield deployment is confirmed as the Q60 family. The pictured Q6075-E is a current family example, not confirmation of the original exact submodel. <a href="https://www.axis.com/products/axis-q60-series">Product source</a>.</sub>
+</td>
+<td width="33%" align="center">
+<img src="https://www.genetec.com/binaries/content/gallery/genetecweb/graphic-assets/webgraphic_photoproduct_autovu-sharpv-front-right-angle_v2.png/webgraphic_photoproduct_autovu-sharpv-front-right-angle_v2.png/genetecweb%3Asmall" alt="Genetec AutoVu SharpV" width="250"><br>
+<b>Genetec AutoVu SharpV</b><br>
+<sub>Exact LPR product documented on Atlanta's original mobile surveillance trailers. <a href="https://www.genetec.com/products/unified-security/autovu">Genetec source</a>.</sub>
+</td>
+<td width="33%" align="center">
+<img src="https://www.axis.com/sites/axis/files/styles/3_2_800_x_533/public/2023-09/Trailer2-Hi_webcover.jpg.webp?h=a5d057f6&itok=ZzDNOudK" alt="Atlanta APD mobile surveillance trailer" width="250"><br>
+<b>APD mobile surveillance trailer</b><br>
+<sub>Atlanta APD/APF deployment documented by Axis and Compass. <a href="https://www.axis.com/customer-story/atlanta-mobile-trailers-fusus">Axis source</a>.</sub>
+</td>
+</tr>
+</table>
+
+See:
+
+* [[Hardware Inventory]]
+* [[Cameras]]
+* [[License Plate Readers]]
+* [[Mobile Surveillance Trailers]]
+* [[Audio and Gunshot Detection]]
+* [[Network and Cellular Hardware]]
 
 ---
 
@@ -246,112 +324,38 @@ Federal funding or interoperability does not by itself establish federal access.
 
 # Vendors + integrators
 
-## [[Axon]]
+The logos below identify companies documented in the Atlanta-area surveillance record. A logo indicates a documented vendor/integrator relationship — **not ownership or operation of the government system**.
 
-Documented Atlanta-area products include:
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://mma.prnewswire.com/media/458930/Axon_Logo.jpg?p=original" alt="Axon logo" width="190"><br>
+<b>[[Axon]]</b>
+</td>
+<td align="center" width="25%">
+<img src="https://www.axis.com/themes/custom/axiscom/img/axis-logo.svg" alt="Axis Communications logo" width="190"><br>
+<b>[[Axis Communications]]</b>
+</td>
+<td align="center" width="25%">
+<img src="https://www.genetec.com/binaries/content/gallery/genetecweb/ie/genetec_logo.svg" alt="Genetec logo" width="190"><br>
+<b>[[Genetec]]</b>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6862f8342ba68c0921138e90_clearspace.webp" alt="Flock Safety logo from official brand guide" width="190"><br>
+<b>[[Flock Safety]]</b>
+</td>
+</tr>
+</table>
 
-* body cameras
-* Evidence.com
-* Fusus
-* TASER
-* Signal Sidearm
-* Axon Air
+Other documented vendors/integrators include:
 
-## [[Fusus]]
+* [[Fusus]] — now an Axon real-time crime center product
+* [[Compass Security Solutions]]
+* Inteleca LLC
+* Signet Electronic Systems
+* NextGen Security LLC
 
-Originally an independent Georgia-area real-time operations company.
-
-Acquired by Axon in 2024.
-
-## [[Flock Safety]]
-
-Documented LPR vendor for:
-
-* APD
-* MARTA
-* Fulton County Sheriff
-
-## [[Axis Communications]]
-
-Major documented camera/security-hardware vendor in Atlanta.
-
-Deployments include:
-
-* Operation Shield
-* Connect Atlanta
-* mobile surveillance trailers
-* Unity Place
-* Public Safety Training Center
-* MARTA
-
-## [[Genetec]]
-
-Documented roles include:
-
-* historical Operation Shield integration
-* AutoVu SharpV LPR
-* MARTA CCTV/video management
-
-## [[Compass Security Solutions]]
-
-Georgia surveillance-system integrator and manufacturer.
-
-Documented Atlanta deployments include:
-
-* APD/APF mobile surveillance trailers
-* Unity Place
-
----
-
-# Hardware
-
-## [[Hardware Inventory]]
-
-Model-by-model index of confirmed hardware and unresolved devices.
-
-## [[Cameras]]
-
-Fixed, mobile, private, transit, roadway, airport, and facility surveillance cameras.
-
-## [[License Plate Readers]]
-
-Tracks separate LPR systems operated by:
-
-* APD
-* MARTA
-* Fulton County
-* mobile surveillance systems
-
-## [[Mobile Surveillance Trailers]]
-
-Compass-built APD/APF platforms combining:
-
-* Axis cameras
-* Genetec AutoVu
-* network audio
-* Fusus
-* wireless communications
-* solar/battery power
-
-## [[Audio and Gunshot Detection]]
-
-Separates:
-
-* ShotSpotter acoustic gunshot detection
-* Axis network audio
-* other audio/communications technologies
-
-## [[Network and Cellular Hardware]]
-
-Connectivity layer behind the surveillance environment:
-
-* fiber
-* cellular
-* wireless
-* public-safety radio
-* satellite
-* FususCORE
-* related communications hardware
+**Logo/trademark note:** Company names and logos are trademarks of their respective owners. Images above are linked from official company or company-provided media/brand sources and are included here solely to identify documented entities discussed in this research.
 
 ---
 
@@ -447,7 +451,7 @@ Read this page before drawing conclusions from relationships in the dossier.
 
 ---
 
-# Common Intelligence Picture
+# Common intelligence picture
 
 Current evidence supports the following high-level picture.
 
@@ -620,58 +624,35 @@ See: [[Boundaries]]
 
 ---
 
-# Current research priorities
+# Image sources and credits
 
-High-value unresolved questions include:
+These image links are intentionally tied to source pages that substantiate the relationship shown.
 
-* current APD/Flock contract
-* APD Flock retention
-* APD outside-agency Flock access
-* current APD/Axon Fusus agreement
-* FususCORE inventory
-* APD Flock → Fusus integration
-* current APD camera inventory
-* current regional Fusus permissions
-* GISAC access relationships
-* federal standing access, if any
-* GDOT law-enforcement camera sharing
-* exact surveillance-network communications hardware
-
-See: [[Open Leads]]
+| Image | What it supports | Source |
+|---|---|---|
+| Atlanta Video Integration Center / Connect Atlanta | APD/APF, Axis, Fusus, public/private camera integration | https://www.axis.com/customer-story/connect-atlanta-fusus |
+| MARTA Police Mobile Command Center | MARTA Police emergency/mobile command infrastructure | https://www.itsmarta.com/mpd-administration2.aspx |
+| GDOT Traffic Management Center | GDOT roadway CCTV / TMC operations | https://www.dot.ga.gov/GDOT/Pages/Resiliency.aspx |
+| Atlanta Police mobile trailer | APD/APF/Compass mobile surveillance deployment | https://www.compasssecuritysolutions.com/ |
+| FususCORE Pro | Edge integration hardware shown in the Atlanta Connect Atlanta case study | https://www.axis.com/customer-story/connect-atlanta-fusus |
+| Flock LPR product image | Flock LPR technology; exact APD model remains unverified | https://www.flocksafety.com/products/license-plate-readers |
+| AXIS Q60 Series example | Q60 family documented in original Operation Shield deployment | https://www.axis.com/products/axis-q60-series |
+| Genetec AutoVu SharpV | Exact LPR product documented on original Atlanta trailers | https://www.genetec.com/products/unified-security/autovu |
+| Atlanta APD mobile trailer | Mobile trailer deployment and Fusus/Axis integration | https://www.axis.com/customer-story/atlanta-mobile-trailers-fusus |
 
 ---
 
 # Reproduce the research
 
-Use:
+Use **[[Sources of Interest]]** to find the underlying records.
 
-**[[Sources of Interest]]**
+Use **[[Timeline]]** to establish when relationships occurred.
 
-to find the underlying records.
+Use **[[Relationships]]** to see how entities connect.
 
-Use:
+Use **[[Open Leads]]** to see what is still unresolved.
 
-**[[Timeline]]**
-
-to establish when relationships occurred.
-
-Use:
-
-**[[Relationships]]**
-
-to see how entities connect.
-
-Use:
-
-**[[Open Leads]]**
-
-to see what is still unresolved.
-
-Use:
-
-**[[Boundaries]]**
-
-to understand what should and should not be inferred.
+Use **[[Boundaries]]** to understand what should and should not be inferred.
 
 ---
 
