@@ -221,7 +221,7 @@ MARTA's separate transit surveillance ecosystem.
 
 GDOT's regional traffic-management and roadway-camera environment.
 
-## [[Hartsfield-Jackson Biometrics]]
+## [[Hartsfield‐Jackson Biometrics]]
 
 Documents separate biometric identity systems operated or provided by:
 
