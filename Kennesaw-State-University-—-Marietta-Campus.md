@@ -1,4 +1,3 @@
-```markdown
 # Kennesaw State University — Marietta Campus
 
 > Regional surveillance connection involving Kennesaw State University, the Marietta Campus, Flock Safety, and Atlanta-area public-safety agencies.
@@ -491,4 +490,3 @@ The university identifies the Office of General Counsel as its Open Records Offi
 - [Open Leads](Open-Leads)
 - [Sources of Interest](Sources-of-Interest)
 - [Boundaries](Boundaries)
-```
