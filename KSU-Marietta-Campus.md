@@ -158,6 +158,12 @@ Source:
 
 The $642,213 figure is the documented award for the named KSU Flock-Raven project.
 
+Flock Safety is not named in KSU's public active-agency contract list, whose current posted PDF is internally dated June 12, 2026. The grant award names the Kennesaw State University Research and Service Foundation as the recipient, so the active-agency list does not resolve the underlying Flock/KSURSF procurement records.
+
+Source:
+
+- [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/procurement-payment-services/procurement/docs/expanded-university-contracts.pdf)
+
 Open procurement questions include:
 
 - total Raven quantity
@@ -205,6 +211,13 @@ Many rows have no KSU network listed under `Networks I'm Sharing`.
 
 The outbound-sharing field must be examined separately for each organization.
 
+The current KSUALPRs dataset manifest lists the **January 22, 2026** export as the KSU report in the public repository. Separate 2026 reports are also preserved for agencies including Marietta Police, Dunwoody Police, Smyrna Police, Paulding County Sheriff's Office, and other Georgia agencies.
+
+Sources:
+
+- [KSUALPRs Flock Sharing Repository](https://github.com/ksualprs/flock-sharing-data)
+- [KSUALPRs Sharing Report Manifest](https://github.com/ksualprs/flock-sharing-data/blob/main/manifest.json)
+
 ---
 
 ## Atlanta Police connection
@@ -236,7 +249,22 @@ Source:
 
 This documents configured Flock sharing in both directions between KSU and Atlanta Police as of January 22, 2026.
 
-KSU's April 2026 Legal Affairs response states that Flock **Network Audit** records can show whether and when an outside-agency search queried the KSU network. KSU Network Audit records for Atlanta Police-originated queries, together with corresponding APD audit records for KSU-originated queries, would establish the dates and volume of actual cross-network searches.
+KSU's April 2026 Legal Affairs response states that Flock **Network Audit** records can show whether and when an outside-agency search queried the KSU network.
+
+### APD search activity
+
+Atlanta's September 2026 city review covered **115,578 APD Flock searches conducted during 2026**. The city reported that approximately **0.07 percent — 79 searches — were flagged for additional investigation** under the audit.
+
+The January 22 KSU export shows that APD had configured access to both:
+
+- Kennesaw State University
+- Kennesaw State University Raven
+
+The APD audit documents Flock search activity by an agency holding KSU network access during the January 22 snapshot. KSU Network Audit records for the same date range can identify APD-originated searches that queried KSU networks.
+
+Source:
+
+- [City of Atlanta — September 2026 Flock audit and proposed safeguards](https://www.atlantaga.gov/Home/Components/News/News/16794/672?category=1&studio=128)
 
 The appearance of a Flock network named **Atlanta GA PD - Genetec** identifies an Atlanta-associated Flock network visible in the export. Direct KSU-to-Genetec integration requires separate technical or contractual records.
 
@@ -317,11 +345,11 @@ KSU and Cobb County Network Audit records are the next record set for identifyin
 
 ## Georgia state connections
 
-The January 22, 2026 report documents both KSU networks being shared with several Georgia state-level organizations.
+The January 22, 2026 report lists several Georgia state-level organizations as recipients of KSU network access.
 
 Selected entries include:
 
-| Organization | KSU network shown as shared |
+| Organization | KSU network(s) listed under `Networks I'm Sharing` |
 |---|---|
 | Georgia Bureau of Investigation | Kennesaw State University; Kennesaw State University Raven |
 | Georgia Attorney General's Office | Kennesaw State University; Kennesaw State University Raven |
@@ -338,11 +366,11 @@ These entries establish configured sharing. Network Audit records can be used to
 
 ## Federal connections
 
-The January 22, 2026 report also contains federal organizations.
+The January 22, 2026 report also lists federal organizations as recipients of KSU network access.
 
 Selected entries include:
 
-| Organization | KSU network shown as shared |
+| Organization | KSU network(s) listed under `Networks I'm Sharing` |
 |---|---|
 | U.S. Postal Inspection Service | Kennesaw State University; Kennesaw State University Raven |
 | Tennessee Valley Authority Police | Kennesaw State University; Kennesaw State University Raven |
@@ -360,7 +388,7 @@ The report documents network-sharing configuration. Network Audit records are th
 
 KSU sharing was not limited to Georgia.
 
-The January 22 report shows KSU networks shared with law-enforcement organizations outside Georgia.
+The January 22 report lists law-enforcement organizations outside Georgia under `Networks I'm Sharing`.
 
 Examples include:
 
@@ -405,15 +433,7 @@ Source:
 
 The export lists both KSU networks as shared to an organization labeled **Flock City PD - Law Enforcement Demo**.
 
-The export does not list:
-
-- administrators of the demo organization
-- individual users
-- who could authenticate to the organization
-- whether anyone in the organization searched KSU data
-- why KSU's networks were shared to it
-
-Unresolved.
+The export identifies the organization and sharing configuration. User, administrator, authentication, search-history, and authorization records are not included in the export.
 
 ---
 
@@ -437,63 +457,127 @@ Source:
 
 - [KSU Legal Affairs Open Records Response — April 8, 2026](https://ksualprs.com/uploads/petition/asklegal-mail1.jpg)
 
-This response makes Network Audit records a primary source for testing actual cross-agency use of KSU's Flock network, including dates and agency-level activity even where KSU cannot see every user or search field.
+Network Audit records provide agency/date evidence of outside-agency queries against KSU networks. KSU's April response states that the KSU view does not include the searched plate, specific KSU camera IDs, or the individual outside-agency username.
 
 ---
 
-## Documented Flock misuse among KSU sharing partners
+## Documented Flock misuse and January 22 sharing comparison
 
-On September 17, 2026, KSUALPRs published a cross-reference of KSU's Flock sharing environment against documented LPR/Flock misuse cases.
+KSUALPRs published its **Misuse Cases Involving KSU Cameras** case table on September 17, 2026. The table documents named and unnamed LPR/Flock misuse cases and links each entry to its underlying reporting or record.
 
-Source:
+The January 22, 2026 KSU Flock export can be paired with that case table using the export field `Networks I'm Sharing`:
+
+- **KSU + Raven** — both KSU networks were configured as shared to the organization.
+- **KSU** — the Kennesaw State University network was configured as shared to the organization.
+- **Directional-only** — a network from the organization appears under `Networks Shared With Me`, while no KSU network is listed for that organization under `Networks I'm Sharing`.
+
+KSUALPRs' reconciliation lists **76 named individuals**, **38 unspecified individuals**, and **1 contextual case**. Because multiple cases involve the same department, the comparison below is organized by agency rather than by individual.
+
+Across Parts 1 and 2, the case table identifies **65 agencies**. The January 22 KSU export shows:
+
+- **55 agencies** receiving one or both KSU networks under `Networks I'm Sharing`
+- **10 agencies** with directional-only relationships in that snapshot
+
+The Ogeechee Circuit District Attorney contextual case is kept separate because the January 22 export contains no Ogeechee Circuit District Attorney row. The recipient table contains **54 rows covering 55 agencies** because the Tracey Royston case is listed once for both Polk County Police and Cedartown Police.
+
+Sources:
 
 - [KSUALPRs — Misuse Cases Involving KSU Cameras](https://ksualprs.com/blog/misuse-cases/)
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
+- [KSUALPRs Sharing Report Manifest](https://github.com/ksualprs/flock-sharing-data/blob/main/manifest.json)
 
-KSUALPRs reports **76 named individuals**, **38 additional unspecified individuals**, and **one contextual case** in its source table, with overlap and directional-sharing notes where applicable. Its headline states that **70** of approximately **113** confirmed network abusers/stalkers in the review had access to KSU's 49 cameras through Flock sharing.
+### Agencies receiving KSU network access on January 22, 2026
 
-For agencies where the January 22 KSU export lists **Kennesaw State University** or **Kennesaw State University Raven** under `Networks I'm Sharing`, the cited cases document Flock/LPR searches, access, discipline, or criminal investigations involving personnel at organizations with KSU network access. Network Audit records can identify whether and which searches queried KSU cameras.
-
-### Georgia agencies
-
-| Agency | Documented misuse/search activity in KSUALPRs source table | Outcome/status reported |
+| Agency | KSU network access in January 22 export | Documented search/misuse record |
 |---|---|---|
-| DeKalb County Police | Sgt. Kabiru Salawu: personal-use Flock searches; eight additional officers were suspended in a separate audit, including five for searches without a legitimate law-enforcement purpose | Fired/arrested; suspensions |
-| Hall County Sheriff's Office | Seven named deputies/investigators connected to non-law-enforcement, personal, or off-duty searches | Firings/resignations; GBI referrals |
-| Savannah Police | Donald Phillips, Marquis Dillard, Calandic Thomas, and Matthew Rich; source reporting also identified additional officers/staff in the same probe | Fired/charged; additional personnel placed on leave or investigated |
-| Richmond County Sheriff's Office | Sean Morrow, Jose Ferrer, Jaquarius Yarbrough, Curtis Hopkins, John McKenzie, and Joshua Johnson; cases include stalking and repeated non-law-enforcement searches | Firings, arrests, criminal charges |
-| Albany Police | Isaac Whitus, Brittney Smith, Nicholas Richardson, Jade Jackson, and Tytianna Davis | Fired/arrested; misuse and oath-of-office charges |
-| Bibb County Sheriff's Office | Tony Lewis, Joseph Callaway, and Coznavian Stubbs; alleged tracking of romantic partners | Charged |
-| Gwinnett County Police | Renee Downer, Derric Holmes, and Matthew Lay; cases include tracking an ex-partner and misuse counts involving plate data | Arrest/firings/charges |
-| Habersham County Sheriff's Office | Jonathan Thomas and Christian Brewer; alleged tracking of people with whom they had relationships | Fired/charged or arrested |
-| Braselton Police | Chief Michael Steffman; separate unnamed officer also cited in later misuse reporting | Arrest/resignation; separate firing/referral |
-| Alpharetta Police | Dustin Bozzo; dozens of searches tied to a former partner and perceived rival | Resigned; criminal investigation |
-| Conyers Police | RTCC supervisor Paige Forte; more than 30 Flock accesses were identified in the GBI investigation as non-law-enforcement use | Fired/charged |
-| Athens-Clarke County Police | Intelligence analyst Nick Barker; repeated tracking of an ex-wife | Fired; GBI referral |
-| Dallas Police | Former 911 director Heidi Taylor; non-law-enforcement Flock access during 2024-2025 | Arrested/charged |
-| Coffee County Sheriff's Office | Former deputy Chris Rozar; stalking-related Flock misuse | Charged/resigned |
-| Colquitt County Sheriff's Office | Former deputy Bentley Hughes; Flock misuse | Arrested; multiple charges |
-| Emerson Police | Former officer Anthony Trapani; Flock misuse associated with two departments | Charged |
-| Clayton County Sheriff's Office | Deputy Errol Farrell; improper Flock searches | Arrested/charged |
-| Covington Police | Former officer Michael Canty; Flock misuse | Arrested |
-| Greene County Sheriff's Office | Deputy Quin'sha Goss; personal-use tracking over a period of months | Fired/arrested |
-| Henry County Police | Officer Patrick Isbell; non-law-enforcement use of plate data | Fired/charged |
-| Milledgeville Police | Major Brandon Sellers; misuse of Flock data | Fired/charged |
-| Echols County Sheriff's Office | Anna Altobello; searches involving people she knew personally | Arrested; multiple charges |
-| Dunwoody Police | Officer Jessica Preston; plate lookup at a colleague's request | Fired |
-| Sandy Springs Police | Reserve Sgt. Francis Esposito; transferred Flock data to a private company where he also worked | Fired |
-| Polk County Police / Cedartown Police | Former officer Tracey Royston; non-law-enforcement access to Cedartown Flock during 2024-2025 | Arrested; four counts reported |
-| Georgia Department of Corrections Intelligence Unit | Special Agent in Charge Robert Keim; GBI stated preliminary information indicated use of the GDC Flock system for a non-law-enforcement purpose | Arrested/charged |
-| Coweta County Sheriff's Office | Three employees resigned during a Flock audit | Resigned |
-| Fayetteville Police | Three officers reportedly searched themselves, friends, or family | Fired; criminal investigation |
-| Peachtree City Police | Two officers connected to misuse investigations | No longer employed; cases referred to GBI |
-| Tift County Sheriff's Office | Deputy ran searches on himself | Demoted; data access revoked |
-| East Point Police | Personal Flock searches by an officer | Internal action reported |
-| Union City Police | Officer subject to a Flock misuse investigation | Forced resignation reported |
-| University of Georgia Police | Civilian employee used Flock for off-campus personal-interest lookups | Demoted; suspended without pay |
-| Chatham County Police | Officer resigned after questioning concerning Flock misuse in late 2024-early 2025 | Resigned |
+| DeKalb County GA PD | KSU + Raven | Personal-use Flock searches; separate audit suspended eight officers, including five for searches without a legitimate law-enforcement purpose. |
+| Hall County GA SO | KSU + Raven | Seven named deputies/investigators tied to personal, non-law-enforcement, requested, or off-duty searches. |
+| Savannah GA PD | KSU + Raven | Four named employees were charged after documented Flock misuse; additional officers/staff were placed on leave or investigated in the same probe. |
+| Richmond County GA SO | KSU | Six named cases include stalking and repeated non-law-enforcement searches; reported counts include 1,639 searches in one case and 100+ in several others. |
+| Albany GA PD | KSU + Raven | Five former officers were arrested after an internal audit identified non-law-enforcement Flock use. |
+| Bibb County SO GA | KSU + Raven | Three former deputies were accused of using plate-reader data to track romantic partners. |
+| Gwinnett County GA PD | KSU + Raven | Cases include tracking an ex-partner and additional charged misuse of plate data. |
+| Habersham County GA SO | KSU + Raven | Two deputies were tied to searches involving people with whom they had personal relationships. |
+| Braselton GA PD | KSU + Raven | Former chief Michael Steffman was charged in a stalking/harassment case involving LPR use; a separate officer was later cited in misuse reporting. |
+| Alpharetta GA PD | KSU + Raven | Dozens of searches were reported involving a former partner and a perceived romantic rival. |
+| Conyers GA PD | KSU + Raven | GBI reported more than 30 Flock accesses for non-law-enforcement purposes by an RTCC supervisor. |
+| Athens-Clarke County GA PD | KSU + Raven | Repeated searches were reported involving an analyst tracking an ex-wife. |
+| Dallas GA PD | KSU + Raven | Former 911 director was charged over non-law-enforcement Flock access during 2024–2025. |
+| Coffee County GA SO | KSU | Former deputy was charged in a stalking-related Flock misuse case. |
+| Colquitt County GA SO | KSU | Former deputy was arrested in a reported Flock misuse case. |
+| Emerson GA PD | KSU + Raven | Former officer was charged in reported Flock misuse involving two departments. |
+| Clayton County GA SO | KSU + Raven | Deputy was arrested and charged over improper Flock searches. |
+| Covington GA PD | KSU + Raven | Former officer was arrested in a reported Flock misuse case. |
+| Greene County GA SO | KSU + Raven | Personal-use tracking over a period of months was reported. |
+| Henry County GA PD | KSU + Raven | Officer was fired and charged over non-law-enforcement use of plate data. |
+| Milledgeville GA PD | KSU + Raven | Major was fired and charged over misuse of Flock data. |
+| Echols County GA SO | KSU | Secretary was arrested after searches involving people she knew personally. |
+| Dunwoody GA PD | KSU + Raven | Officer was fired after a plate lookup performed at a colleague’s request. |
+| Sandy Springs GA PD | KSU + Raven | Reserve sergeant was fired after transferring Flock data to a private company where he also worked. |
+| Polk County GA PD / Cedartown GA PD | KSU + Raven to both agencies | Former officer Tracey Royston was charged over non-law-enforcement access to Cedartown Flock during 2024–2025. |
+| Georgia Department of Corrections Intelligence Unit | KSU + Raven | GBI reported preliminary information indicating non-law-enforcement use of the GDC Flock system by a Special Agent in Charge. |
+| Coweta County GA SO | KSU + Raven | Three employees resigned during a Flock audit. |
+| Fayetteville GA PD | KSU + Raven | Three officers were fired after reported searches involving themselves, friends, or family. |
+| Peachtree City GA PD | KSU + Raven | Two officers were no longer employed after misuse investigations; cases were referred to GBI. |
+| Tift County GA SO | KSU + Raven | Deputy was demoted and lost data access after searches on himself. |
+| East Point GA PD | KSU + Raven | Personal Flock searches by an officer were reported. |
+| Union City GA PD | KSU + Raven | Officer was reported forced to resign after a Flock misuse investigation. |
+| University of Georgia GA PD | KSU + Raven | Civilian employee was demoted and suspended after off-campus personal-interest lookups. |
+| Chatham County GA PD | KSU + Raven | Officer resigned after questioning concerning reported Flock misuse in late 2024–early 2025. |
+| Greer SC PD | KSU | Two former officers were tied to personal-use or relationship-related Flock searches. |
+| Colleton County SO SC | KSU | One lieutenant was reported to have made 62 unauthorized searches; another was reported to have made about 2,700 unauthorized searches. |
+| Anderson County SC SO | KSU | Two deputies were investigated for Flock use; one case was described as misuse and another as improper use/policy violation. |
+| Greenville County SC SO | KSU | Two employees were fired in reported Flock misuse cases. |
+| Richland County SC SO | KSU | Former deputy was fired and arrested over non-law-enforcement use. |
+| Mauldin SC PD | KSU | Officer was reported to have made 166 searches tracking a former partner. |
+| Brevard County FL SO | KSU | Former deputy resigned after an ex-girlfriend plate lookup was identified. |
+| Niceville FL PD | KSU | Former officer used Flock to track an officer and spouse; arrest and plea were reported. |
+| Fort Pierce FL PD | KSU | Officer was charged after allegedly tracking an ex-girlfriend hundreds of times. |
+| Sarasota FL PD | KSU | Former officer was reported to have made hundreds of non-law-enforcement plate lookups. |
+| Indian River County FL SO | KSU | Sergeant was placed on paid leave amid a reported Flock misuse inquiry. |
+| Lufkin TX PD | KSU | Officer was reported to have conducted 10,000+ searches involving an ex-girlfriend and associates; indictment followed. |
+| Amarillo TX PD | KSU | Officer was reported to have conducted 76 searches involving a perceived romantic rival. |
+| Joplin MO PD | KSU | Former officer was reported to have made hundreds of improper searches, including monitoring romantic partners. |
+| Louisville Metro KY PD | KSU | One officer was charged after hundreds of searches involving an ex-partner and associates; a second case involved a colleague search and prior credential sharing. |
+| Oak Ridge TN PD | KSU | Former officer was indicted on official-misconduct counts that included personal use of Flock. |
+| Shelby County TN SO | KSU | Deputy was reported to have made more than 100 ALPR searches tracking an ex-wife. |
+| Johnson County TX SO | KSU | Officer conducted a nationwide Flock search for a woman connected to an abortion investigation. |
+| Brentwood MO PD | KSU | Officer was found to have sustained policy violations after tracking an ex-wife during divorce proceedings. |
+| St. Charles County MO PD | KSU | Civilian employee resigned after reported personal misuse described by the agency as egregious. |
 
-Primary Georgia records independently confirm several of the cases above. GBI states that an Albany Police internal audit found multiple former officers accessed retained Flock data for non-law-enforcement purposes; that four former Savannah Police employees accessed Flock for non-law-enforcement purposes; that Conyers Police supervisor Paige Forte accessed Flock more than 30 times for non-law-enforcement purposes; and that preliminary information indicated GDC Special Agent in Charge Robert Keim used the GDC Flock system for a non-law-enforcement purpose.
+The entries above pair two separate records: documented search/misuse activity from the KSUALPRs case table and configured KSU access from the January 22 export. KSU Network Audit records can identify which outside-agency searches queried KSU networks and the dates of those queries.
+
+### Directional-only relationships in the January 22 export
+
+These agencies appear in the KSUALPRs misuse table, but the January 22 KSU export does **not** list a KSU network under `Networks I'm Sharing` for the organization.
+
+| Agency | January 22 direction | Documented search/misuse record |
+|---|---|---|
+| Deer Park TX PD | Deer Park TX PD visible to KSU; no KSU network listed under `Networks I'm Sharing` | 165 searches of one plate without a law-enforcement purpose were reported; officer was suspended and reassigned. |
+| Creve Coeur IL PD | Creve Coeur network visible to KSU; no KSU network listed outbound | Police chief was reported to have tracked an ex-wife and directed others to conduct searches. |
+| Matteson IL PD | Matteson network visible to KSU; no KSU network listed outbound | Officer was reported to have made hundreds of searches involving a former domestic partner and new partner. |
+| Berkeley IL PD | Berkeley network visible to KSU; no KSU network listed outbound | Officer resigned during an investigation into reported misuse. |
+| Winnebago County IL SO | Winnebago County network visible to KSU; no KSU network listed outbound | Former deputy was charged in a case involving tracking an ex-girlfriend and her partner. |
+| Baytown TX PD | Baytown network visible to KSU; no KSU network listed outbound | Officer resigned amid an internal and criminal investigation. |
+| Itasca IL PD | Itasca network visible to KSU; no KSU network listed outbound | Officer was fired after a records request prompted review of Flock use. |
+| West Chicago IL PD | West Chicago network visible to KSU; no KSU network listed outbound | Officer was placed on paid leave during a reported investigation. |
+| Waukesha County WI SO | Waukesha County network visible to KSU; no KSU network listed outbound | Multiple deputies were alleged in litigation to have made 100+ searches of a complainant’s vehicle. |
+| Racine WI PD | Racine network visible to KSU; no KSU network listed outbound | Two officers were reported under investigation; the KSUALPRs table separately labels Racine as receiving no KSU data. |
+
+These rows are kept outside the KSU-recipient table because the January 22 snapshot shows no outbound KSU network access for them.
+
+### Contextual case
+
+KSUALPRs lists **Andrae Wright**, then associated with the Ogeechee Circuit District Attorney’s Office and formerly with the Effingham County Sheriff’s Office, as a contextual June 2026 Flock misuse/stalking case. The January 22 KSU export contains no Ogeechee Circuit District Attorney’s Office row. It does contain **Effingham County GA SO**, with **Kennesaw State University** listed under `Networks I'm Sharing`. The former-agency relationship is retained as contextual rather than assigned to the Ogeechee Circuit DA’s Office.
+
+### Georgia official-record confirmation
+
+Georgia Bureau of Investigation releases independently document several cases in the recipient table:
+
+- Albany Police: former officers accessed retained Flock data for non-law-enforcement purposes.
+- Savannah Police: former employees accessed Flock for non-law-enforcement purposes.
+- Conyers Police: preliminary information identified more than 30 Flock accesses for non-law-enforcement purposes by Paige Forte.
+- Georgia Department of Corrections: preliminary information indicated non-law-enforcement use of the GDC Flock system by Robert Keim.
 
 Sources:
 
@@ -502,28 +586,22 @@ Sources:
 - [GBI — Conyers Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-07-23/gbi-arrests-conyers-police-department-employee-misuse-license-plate)
 - [GBI — Georgia Department of Corrections Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-09-01/gbi-arrests-gdc-special-agent-charge-misuse-license-plate-reader-system)
 
-### Interstate sharing
-
-The KSUALPRs source table also documents misuse cases involving KSU-sharing agencies in South Carolina, Florida, Texas, Illinois, Missouri, Kentucky, Tennessee, Wisconsin, and other states. Reported cases include repeated personal searches, stalking-related queries, unauthorized searches, login sharing, and non-law-enforcement use.
-
-The January 22 KSU sharing export should be paired with the KSUALPRs case table to identify which agencies received KSU network access at the time of the export. Directional-only relationships should be kept separate from agencies that received KSU data.
-
 ### Network Audit records
 
-KSU's April 8, 2026 Legal Affairs response states that Flock **Network Audit** can show whether and when an outside-agency search queried the KSU network.
+KSU’s April 8, 2026 Legal Affairs response states that Flock **Network Audit** can show whether and when an outside-agency search queried the KSU network.
 
-Records releases should therefore include:
+Records needed to complete the search-to-camera match:
 
-- KSU Network Audit logs for every agency in the KSUALPRs misuse cross-reference that received KSU network access
-- date and time of each query against the KSU network
+- KSU Network Audit logs for every recipient agency above
+- the date and time of each query against a KSU network
 - requesting organization
-- network queried
-- search reason or audit reason fields available to KSU
-- corresponding user-level audit records from the outside agency where KSU cannot identify the individual user
-- corresponding plate/search terms from the outside agency where legally releasable
-- historical KSU sharing exports showing when access was added, removed, or changed
+- KSU network queried
+- search-reason or audit-reason fields available to KSU
+- outside-agency user audit records where KSU cannot identify the individual user
+- outside-agency plate/search fields where releasable
+- historical KSU sharing exports sufficient to establish when access was added, removed, or changed
 
-This record set can distinguish configured access from actual use and identify whether and which documented misuse searches queried KSU cameras.
+The resulting audit records can tie documented searches to KSU network use at the agency and date level.
 
 ---
 
@@ -543,7 +621,13 @@ Sources:
 - [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
 - [KSU Video Monitoring Standard](https://campus.kennesaw.edu/offices-services/uits/docs/standards-procedures/video-monitoring-standard-09-2024.pdf)
 
-The current VMS software vendor is not identified in the cited public documents.
+KSU's 2024 Annual Security and Fire Safety Report states that security cameras are placed at strategic campus locations, including most parking decks and certain higher-risk interior areas. The report states that cameras are not actively monitored, footage is saved on a digital feed, and camera operation is routinely checked through the central monitoring station.
+
+Source:
+
+- [KSU 2024 Annual Security and Fire Safety Report](https://campus.kennesaw.edu/offices-services/public-safety-police/docs/final-2024-asfr.pdf)
+
+KSU's VMS End User Guide states that the specific VMS manufacturer and software version are designated by DPS/UP. The guide also defines a DPS/UP-designated camera installation and maintenance vendor or integrator. Neither the current manufacturer/software version nor the designated vendor is named in the guide.
 
 ---
 
@@ -651,7 +735,7 @@ The cited records do not explain the difference. Possible causes include:
 - later retention changes
 - implementation differences
 
-Current KSU implementation remains unresolved.
+Current implementation is not stated in the cited records.
 
 ---
 
@@ -737,9 +821,7 @@ Source:
 
 - [KSU AI Lab](https://campus.kennesaw.edu/offices-services/uits/services/research-services/ai-lab.php)
 
-These pages provide location-specific examples of Marietta Campus video surveillance.
-
-They are not a complete Marietta camera inventory.
+These records confirm location-specific Marietta Campus video surveillance but do not provide a complete campus camera inventory.
 
 ---
 
@@ -784,9 +866,32 @@ Source:
 
 - [KSU Design and Construction Standards](https://campus.kennesaw.edu/offices-services/planning-construction/docs/d-c-standards-and-appendix-combined.pdf)
 
+KSU's current software catalog identifies **Salto** as the university's door-access/control system, and KSU's service-status page lists Salto as an operational service.
+
+Sources:
+
+- [KSU UITS — Software](https://campus.kennesaw.edu/offices-services/uits/technology-guides/software-downloads.php)
+- [KSU Service Status](https://status.kennesaw.edu/)
+
 These are university design and installation standards.
 
 They do not establish that every listed model is installed in every Marietta building.
+
+### Door hardware contractors
+
+KSU's public active-contract list identifies three contractors for **KSU Door Hardware, Installation and Maintenance Services** through **May 31, 2027**:
+
+| Contractor | KSU contract |
+|---|---|
+| Independent Hardware, Inc. | 23-01909 |
+| DH Pace Company, Inc. | 23-01908 |
+| Academy Lock & Key Inc. | 23-01895 |
+
+Source:
+
+- [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/procurement-payment-services/procurement/docs/expanded-university-contracts.pdf)
+
+The contract titles establish current door-hardware installation and maintenance relationships. The public list does not identify which contractor, if any, serves as KSU's Salto-specific system integrator.
 
 ---
 
@@ -938,14 +1043,6 @@ Source:
 
 - [KSUALPRs — Flock Safety and KSU's Data Security Policy](https://ksualprs.com/blog/data-security-policy/)
 
-Open records needed to document this governance relationship:
-
-- the complete executed KSU/Flock or KSURSF/Flock agreement
-- the incorporated Data Security Policy language and attachments
-- KSU's formal data classification for Flock ALPR records
-- vendor security-review or exception records
-- any KSU compliance review, remediation record, or formal finding concerning Flock
-
 ---
 
 ## Parking license plate recognition
@@ -964,14 +1061,47 @@ Sources:
 - [KSU Student Permits](https://campus.kennesaw.edu/offices-services/parking/parking-information/student-permits.php)
 - [KSU Parking News](https://campus.kennesaw.edu/offices-services/parking/parking-information/parking-news.php)
 
-No integration between KSU Parking LPR and the KSU Police Flock deployment is established in the cited records.
+KSU Parking LPR and the KSU Police Flock deployment are documented as separate systems. Any technical or data integration between them remains an open lead.
 
-Unresolved:
+### Parking LPR data handling
 
-- parking LPR camera manufacturer
-- parking LPR model
-- parking LPR retention period
-- connection between Parking LPR and KSU Police Flock data
+The January 27, 2020 KSU Faculty Senate agenda included a motion asking Parking and Transportation to create an automated-license-plate-reader policy and inform employees about:
+
+- how captured data was being used
+- where the data was stored
+- security measures applied to the data
+
+The meeting minutes record KSU administrators' response. KSU's Associate Vice-President of IT and Deputy CIO stated that:
+
+- parking LPR data was deleted after **one day** unless it was "hit data"
+- "hit data" was retained for **90 days**
+- KSU contracted with **T2**
+- the T2 environment was cloud-hosted
+- T2 had signed a confidentiality agreement
+- the data was not shared externally
+
+KSU's CISO stated that the data remained KSU property through contract and repeated that it was not shared.
+
+The Faculty Senate motion requesting an ALPR policy passed unanimously.
+
+Sources:
+
+- [KSU Faculty Senate Agenda — January 27, 2020](https://campus.kennesaw.edu/policies-governance/faculty-senate/meetings-minutes/docs/fs-agenda-27jan20.pdf)
+- [KSU Faculty Senate Minutes — January 27, 2020](https://campus.kennesaw.edu/policies-governance/faculty-senate/meetings-minutes/docs/senate-minutes-27jan-20.pdf)
+
+These statements document KSU's Parking LPR handling in January 2020. Current Parking pages confirm continued LPR and RoVR use but do not publish current retention settings.
+
+### Mobile and fixed Parking LPR
+
+KSU Parking and Transportation's February 24, 2021 committee minutes state that its LPR system used cameras mounted on enforcement trucks. The same minutes state that handheld units had been upgraded to scan plates and retrieve associated information.
+
+At that meeting, fixed LPR cameras at parking entrances were described as a **3-to-5-year goal**, with Central Deck given as an example location where fixed LPR could improve enforcement efficiency.
+
+Source:
+
+- [KSU Parking & Transportation Committee Minutes — February 24, 2021](https://campus.kennesaw.edu/offices-services/parking/docs/meeting-minutes/february-2021-committee-meeting-minutes.pdf)
+
+The 2021 record establishes mobile/truck-mounted LPR and handheld scanning at that time. Current KSU Parking pages do not identify whether fixed LPR was later deployed.
 
 ---
 
@@ -991,41 +1121,39 @@ Source:
 
 - [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/procurement-payment-services/procurement/docs/expanded-university-contracts.pdf)
 
-The contract record establishes a T2 relationship through June 30, 2026.
+KSU's cited active-contract list is marked **current as of June 12, 2026** and shows the T2 agreement through June 30, 2026. A later T2 renewal or replacement is not listed in that June 12 snapshot.
 
-A post-June 2026 renewal is not identified in the cited contract records.
+T2 Systems currently markets **RoVR — Retrieval of Vehicle Registration** as its cloud-based registered-owner lookup service. T2's Flex documentation identifies RoVR as T2's registered-owner lookup service and documents configuration for receiving owner and vehicle information.
+
+KSU's current Parking pages use the same **RoVR/ROVR** name, KSU's 2026 contract list identifies **KSU T2 Systems Parking Software**, and KSU's January 2020 Faculty Senate minutes identify T2 as the university's cloud-hosted Parking LPR contractor.
+
+Sources:
+
+- [T2 Systems — License Plate Recognition and RoVR](https://www.t2systems.com/parking-systems-solutions-lpr/)
+- [T2 Flex — RoVR Settings](https://help-flex.t2systems.com/Content/C_Procedure%20Topics/Configuration/System%20Settings/RoVR%20Settings.htm)
+- [KSU Faculty Senate Minutes — January 27, 2020](https://campus.kennesaw.edu/policies-governance/faculty-senate/meetings-minutes/docs/senate-minutes-27jan-20.pdf)
+
+The public records establish T2 as KSU's documented Parking software/vendor environment. They do not identify the current Parking LPR camera manufacturer or a post-June 2026 T2 renewal.
 
 ---
 
 ## Police records management
 
-KSU's 2026 active-contract list identified:
+KSU's active-contract list identifies:
 
-**End2End Public Safety / ARMS**
-
-Contract:
-
-**26-01028**
-
-Purpose:
-
-**Support and Maintenance for ARMS Enterprise Records Management System**
-
-Term shown through:
-
-**June 30, 2026**
-
-Procurement reference:
-
-**PE-54300-SS-2026-000000099**
+| Field | Record |
+|---|---|
+| Vendor | End2End Public Safety / ARMS |
+| Contract | 26-01028 |
+| Purpose | Support and Maintenance for ARMS Enterprise Records Management System |
+| Renewed through | **June 30, 2027** |
+| Procurement reference | PE-54300-SS-2026-000000099 |
 
 Source:
 
 - [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/procurement-payment-services/procurement/docs/expanded-university-contracts.pdf)
 
-The record establishes the historical ARMS relationship through June 30, 2026.
-
-A later renewal or replacement RMS has not been established here.
+The public contract list therefore documents continued KSU use/support of the ARMS Enterprise Records Management System through June 30, 2027.
 
 ---
 
@@ -1047,13 +1175,6 @@ Source:
 - [KSU — Public Safety and University Police Named Nation's Top Safety Department](https://www.kennesaw.edu/news/stories/2017/campus_safety_award.php)
 
 This documents historical deployment.
-
-Unresolved:
-
-- current 2026 body-camera vendor
-- current model
-- current number of cameras
-- current replacement cycle
 
 USG's current retention schedule requires vehicle/body-worn recordings to be retained for at least **180 days**, with longer retention for footage connected to investigations, accidents, detainments, or use of force.
 
@@ -1164,6 +1285,20 @@ The Flock sharing records nevertheless document network sharing between Marietta
 ---
 
 ## Records retention
+
+### Documented KSU system settings
+
+| System | Documented retention | Record date / status |
+|---|---:|---|
+| Parking LPR / T2 | 1 day for ordinary data; 90 days for "hit data" | KSU administrator statement, January 27, 2020; current setting not published |
+| Standard VMS video | 12-day minimum | KSU Video Monitoring Standard, September 2024 |
+| Elevated-risk VMS video | 30-day minimum | KSU Video Monitoring Standard, September 2024 |
+| KSU Police Flock ALPR | Configured retention period not published | Current setting remains an open lead |
+
+Sources:
+
+- [KSU Faculty Senate Minutes — January 27, 2020](https://campus.kennesaw.edu/policies-governance/faculty-senate/meetings-minutes/docs/senate-minutes-27jan-20.pdf)
+- [KSU Video Monitoring Standard](https://campus.kennesaw.edu/offices-services/uits/docs/standards-procedures/video-monitoring-standard-09-2024.pdf)
 
 University System of Georgia schedules provide additional context for records that may exist beyond what is currently published online.
 
@@ -1474,15 +1609,7 @@ The cited records do not establish that KSU's Raven deployment intercepts protec
 
 ### KSU Flock-Raven project
 
-**Georgia Governor's Office of Planning and Budget**
-
-funded
-
-**Kennesaw State University Research and Service Foundation**
-
-for the
-
-**KSU Flock-Raven Safety System**
+**Georgia Governor's Office of Planning and Budget** funded the **Kennesaw State University Research and Service Foundation** for the **KSU Flock-Raven Safety System**.
 
 Documented award:
 
@@ -1493,57 +1620,22 @@ Sources:
 - [Georgia OPB Grant Awards](https://opb.georgia.gov/public-safety-and-community-violence-reduction-grant-0)
 - [KSU Research and Service Foundation](https://campus.kennesaw.edu/offices-services/research/about/research-service-foundation/index.php)
 
-### Atlanta Police
+### January 22, 2026 sharing relationships
 
-**Kennesaw State University**
+| Organization | Networks visible to KSU | KSU networks listed under `Networks I'm Sharing` |
+|---|---|---|
+| Atlanta Police Department | Atlanta-associated Flock networks, including Atlanta GA PD, Airport Division, Condor, Flex, LR, Atlanta GA PD - Genetec, and Genetec Test Network | Kennesaw State University; Kennesaw State University Raven |
+| Marietta Police Department | Marietta GA PD - Falcon; Flex; Raven; FlockOS Live Video; Condor | Kennesaw State University; Kennesaw State University Raven |
+| Cobb County Police Department | Cobb County GA PD - Flex; Cobb County GA PD; Cobb County Parks & Rec | Kennesaw State University; Kennesaw State University Raven |
+| Georgia Bureau of Investigation | GBI network(s) listed in the export | Kennesaw State University; Kennesaw State University Raven |
+| Georgia Attorney General's Office | Georgia Attorney General network(s) listed in the export | Kennesaw State University; Kennesaw State University Raven |
+| U.S. Postal Inspection Service | USPIS network(s) listed in the export | Kennesaw State University; Kennesaw State University Raven |
 
-shares Flock networks with
-
-**Atlanta Police Department**
-
-### Marietta Police
-
-**Kennesaw State University**
-
-shares Flock networks with
-
-**Marietta Police Department**
-
-### Cobb County Police
-
-**Kennesaw State University**
-
-shares Flock networks with
-
-**Cobb County Police Department**
-
-### Georgia Bureau of Investigation
-
-**Kennesaw State University**
-
-shares Flock networks with
-
-**Georgia Bureau of Investigation**
-
-### Georgia Attorney General's Office
-
-**Kennesaw State University**
-
-shares Flock networks with
-
-**Georgia Attorney General's Office**
-
-### U.S. Postal Inspection Service
-
-**Kennesaw State University**
-
-shares Flock networks with
-
-**U.S. Postal Inspection Service**
-
-Source for sharing relationships:
+Source:
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
+
+The same export contains additional state, federal, local, and out-of-state recipients. The misuse comparison above separately identifies recipients appearing in the KSUALPRs case table and keeps directional-only relationships separate.
 
 ---
 
@@ -1551,18 +1643,20 @@ Source for sharing relationships:
 
 Kennesaw State University, Atlanta Police, Marietta Police, Cobb County Police, GBI, and the other organizations named here are separate operators and access holders.
 
-The **49 Flock ALPR figure is KSU-wide**. KSUALPRs' public map currently identifies 33 of those locations across the two campuses; the remaining 16 locations are an open inventory question.
+The **49 Flock ALPR figure is KSU-wide**. KSUALPRs currently maps 33 of those locations across KSU campuses. The remaining 16 locations are unresolved in the public inventory.
 
-The total Raven quantity remains unresolved. KSUALPRs currently maps 26 Raven locations.
+KSUALPRs currently maps **26 Raven locations**. Total Raven quantity remains unresolved.
 
-A Flock sharing row documents the network relationship shown in that export. The direction matters:
+Flock export direction is read as:
 
-- `Networks Shared With Me` = networks visible to KSU in that row
-- `Networks I'm Sharing` = KSU networks configured as shared to that organization
+- `Networks Shared With Me` — networks visible to KSU
+- `Networks I'm Sharing` — KSU networks shared to the listed organization
 
-KSU's April 2026 Open Records response shows that actual cross-agency query activity can be investigated through Flock Network Audit records, although KSU said some user- and plate-level details were not visible to it.
+The January 22 misuse comparison classifies agencies in the KSUALPRs case table as KSU recipients or directional-only relationships using the export's two sharing fields. The Ogeechee Circuit District Attorney contextual case is listed separately because no matching Ogeechee Circuit row appears in the January 22 export.
 
-A Flock-sharing relationship is separate from access to KSU's:
+KSU's April 2026 Legal Affairs response identifies Flock Network Audit as the record set for determining whether and when an outside-agency search queried KSU's network.
+
+Flock network sharing is separate from KSU access to:
 
 - campus VMS
 - Salto door-access records
@@ -1571,20 +1665,11 @@ A Flock-sharing relationship is separate from access to KSU's:
 - police RMS
 - other university databases
 
-No direct KSU connection has yet been documented to:
-
-- Axon Fusus
-- Connect Atlanta
-- Operation Shield
-- APD's Genetec environment
-
-The Flock export does contain a network label named **Atlanta GA PD - Genetec**. That label is documented; the architecture behind it and any direct KSU-to-Genetec integration remain open records questions.
+The Flock export contains an Atlanta-associated network labeled **Atlanta GA PD - Genetec**. The architecture and contractual relationship behind that network label remain an open records question.
 
 The City of Marietta's **$411,180** ALPR grant and KSU's **$642,213** Flock-Raven grant are separate awards.
 
-KSUALPRs' misuse-case research documents that multiple organizations in KSU's Flock-sharing environment have separately documented LPR/Flock misuse cases. Network Audit history is the record set needed to determine whether a particular outside-agency search queried KSU's network.
-
-KSU's published 12-day general VMS minimum and USG's current 30-day security-surveillance retention schedule are both public records. Current implementation and reconciliation remain open.
+KSU's published 12-day general VMS minimum and the current USG 30-day security-surveillance retention schedule are both public records. Current implementation remains an open records question.
 
 See:
 
@@ -1596,14 +1681,13 @@ See:
 
 ### Flock procurement
 
+KSU's public active-agency contract list does not name Flock Safety; the OPB award names KSURSF as the grant recipient. Remaining procurement records include:
+
 - complete KSU/Flock contract
 - complete KSURSF/Flock contract
-- Flock quotes
-- Flock order forms
-- purchase orders
-- invoices
-- renewals
-- amendments
+- Flock quotes and order forms
+- purchase orders and invoices
+- renewals and amendments
 - complete $642,213 grant application
 - grant project narrative
 - detailed grant budget
@@ -1633,18 +1717,18 @@ See:
 
 ### Network Audit
 
-- KSU Network Audit logs involving Atlanta Police
+- KSU Network Audit export covering APD's 2026 search period, including the 115,578 searches reviewed by Atlanta
 - KSU Network Audit logs involving Marietta Police
 - KSU Network Audit logs involving Cobb County Police
 - KSU Network Audit logs involving GBI
 - KSU Network Audit logs involving Flock City PD - Law Enforcement Demo
-- KSU Network Audit logs for every agency in the KSUALPRs September 17, 2026 misuse cross-reference that received KSU network access
-- complete agency/date query history for Georgia Department of Corrections, Albany Police, Savannah Police, Conyers Police, DeKalb County Police, Hall County Sheriff's Office, Gwinnett County Police, Richmond County Sheriff's Office, and other documented misuse-linked sharing partners
-- corresponding outside-agency user audit records where KSU cannot identify the individual user
-- corresponding outside-agency plate/search fields where releasable
-- historical Network Audit exports sufficient to cover the date range of each cited misuse case
+- KSU Network Audit logs for every agency in the recipient table under **Documented Flock misuse and January 22 sharing comparison**
+- agency/date query histories for documented misuse-linked recipients
+- outside-agency user audit records where KSU cannot identify the individual user
+- outside-agency plate/search fields where releasable
+- historical Network Audit exports covering the dates of the cited misuse cases
 
-### Sharing governance
+### Sharing history + governance
 
 - written KSU/APD Flock sharing agreement
 - written KSU/Marietta Flock sharing agreement
@@ -1652,17 +1736,41 @@ See:
 - written KSU/GBI Flock sharing agreement
 - authorization for sharing to Flock City PD - Law Enforcement Demo
 - administrator/user list for the Flock demo organization where releasable
+- authentication/access-control records for the Flock demo organization where releasable
+- Network Audit/search history for the demo organization
 - KSU sharing export newer than January 22, 2026
-- historical KSU sharing exports predating January 22, 2026
+- KSU sharing exports predating January 22, 2026
 - change history for KSU sharing permissions
+
+The current public KSUALPRs manifest lists January 22, 2026 as the KSU report. A newer KSU report is not listed in that manifest.
+
+### Data security + vendor governance
+
+- complete executed KSU/Flock or KSURSF/Flock agreement
+- incorporated Data Security Policy language and attachments
+- KSU's formal data classification for Flock ALPR records
+- vendor security-review or exception records
+- KSU compliance review, remediation record, or formal finding concerning Flock
+
+### Atlanta Police
+
+- APD disposition of the **79 searches** flagged in its September 2026 review
+- APD audit records for the flagged searches
+- KSU Network Audit match for those APD searches
+- resulting discipline, referral, or closure records
+
+### Marietta + Cobb search activity
+
+- Marietta Police Flock search/audit logs for periods in which KSU networks were shared
+- Cobb County Police Flock search/audit logs for periods in which KSU networks were shared
+- KSU Network Audit matches for Marietta- and Cobb-originated queries
 
 ### Video surveillance
 
 - complete Marietta Campus camera inventory
-- current VMS software vendor
-- current VMS integrator
-- camera manufacturers
-- camera models
+- current VMS manufacturer and software version designated by DPS/UP
+- current DPS/UP-designated VMS installation/maintenance vendor or integrator
+- camera manufacturers and models
 - camera counts by building
 - current VMS user/role list
 - current ordinary-camera retention implementation
@@ -1691,17 +1799,19 @@ Because USG requires as-built plans, layouts, and specifications to be retained 
 - door-access audit field definitions
 - blank/sample audit report
 - Mobile Talon Card device fields stored in access logs
-- current Salto backend architecture
-- current access-control integrator
+- Salto server/backend architecture and hosting
+- current Salto-specific access-control integrator
 
 ### Parking LPR
 
-- current parking LPR camera manufacturer
-- current parking LPR model
-- parking LPR retention period
-- current T2 contract or replacement
-- ROVR agreement
-- basis for ROVR registered-owner queries
+- current written Parking ALPR policy and revisions since the January 2020 Faculty Senate motion
+- current Parking LPR retention settings and whether the documented 2020 one-day/90-day practice changed
+- current mobile, handheld, and fixed-LPR deployment inventory
+- current parking LPR camera manufacturer and model
+- documentation showing whether the 2021 fixed-LPR plan was implemented
+- post-June 2026 T2 renewal or replacement
+- current KSU/T2 RoVR agreement, addendum, or implementation record
+- source and legal/contractual mechanism for KSU RoVR registered-owner queries
 - any integration between Parking LPR and Public Safety
 
 ### Police systems
@@ -1709,12 +1819,14 @@ Because USG requires as-built plans, layouts, and specifications to be retained 
 - current body-worn-camera vendor
 - current body-camera model
 - current body-camera inventory
-- post-June 2026 ARMS/End2End renewal
-- replacement RMS if ARMS was not renewed
-- documented interfaces between RMS, CAD, VMS, body cameras, or Flock
+- current body-camera replacement cycle
+- documented interfaces between ARMS RMS, CAD, VMS, body cameras, or Flock
+
+The End2End Public Safety / ARMS support contract is resolved in the public active-contract list through **June 30, 2027**.
 
 ### Atlanta integration
 
+- technical or contractual records defining the **Atlanta GA PD - Genetec** Flock network
 - any documented KSU connection to Axon Fusus
 - any documented KSU connection to Connect Atlanta
 - any documented KSU connection to Operation Shield
