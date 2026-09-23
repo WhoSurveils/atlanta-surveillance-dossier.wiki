@@ -236,17 +236,9 @@ Source:
 
 This documents configured Flock sharing in both directions between KSU and Atlanta Police as of January 22, 2026.
 
-It does not establish:
+KSU's April 2026 Legal Affairs response states that Flock **Network Audit** records can show whether and when an outside-agency search queried the KSU network. KSU Network Audit records for Atlanta Police-originated queries, together with corresponding APD audit records for KSU-originated queries, would establish the dates and volume of actual cross-network searches.
 
-- that Atlanta Police searched a particular KSU record
-- that KSU searched a particular Atlanta Police record
-- how often searches occurred
-- which user conducted a search
-- which plate was searched
-- which camera returned a result
-- the investigative reason for a specific search
-
-The appearance of a Flock network named **Atlanta GA PD - Genetec** does not establish direct KSU integration with APD's Genetec environment.
+The appearance of a Flock network named **Atlanta GA PD - Genetec** identifies an Atlanta-associated Flock network visible in the export. Direct KSU-to-Genetec integration requires separate technical or contractual records.
 
 See:
 
@@ -286,6 +278,8 @@ KSUALPRs also preserves a separate **Marietta Police Flock sharing report dated 
 
 That report provides a second record of reciprocal KSU-Marietta Flock sharing.
 
+KSU and Marietta Network Audit records are the next record set for identifying actual cross-network searches, including dates and agency-level query activity.
+
 Source:
 
 - [Marietta Police Flock Sharing Report — April 9, 2026](https://github.com/ksualprs/flock-sharing-data/blob/main/reports/marietta-ga-pd/2026-04-09.csv)
@@ -317,6 +311,8 @@ Source:
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
+KSU and Cobb County Network Audit records are the next record set for identifying actual cross-network searches.
+
 ---
 
 ## Georgia state connections
@@ -336,9 +332,7 @@ Source:
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
-These entries establish configured sharing.
-
-They do not establish actual searches.
+These entries establish configured sharing. Network Audit records can be used to identify actual outside-agency queries of the KSU network.
 
 ---
 
@@ -358,9 +352,7 @@ Source:
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
-The report documents network-sharing configuration.
-
-It does not establish whether those organizations searched KSU data.
+The report documents network-sharing configuration. Network Audit records are the relevant record set for determining whether and when those organizations queried the KSU network.
 
 ---
 
@@ -449,76 +441,89 @@ This response makes Network Audit records a primary source for testing actual cr
 
 ---
 
-## Sharing partners with documented Flock misuse cases
+## Documented Flock misuse among KSU sharing partners
 
-On September 17, 2026, KSUALPRs published a cross-reference of KSU's Flock sharing environment against publicly documented LPR misuse cases around the country.
+On September 17, 2026, KSUALPRs published a cross-reference of KSU's Flock sharing environment against documented LPR/Flock misuse cases.
 
 Source:
 
 - [KSUALPRs — Misuse Cases Involving KSU Cameras](https://ksualprs.com/blog/misuse-cases/)
+- [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
-The post catalogs named and unnamed misuse cases involving agencies connected to KSU through Flock sharing data. Its reconciliation lists **76 named individuals**, **38 additional unspecified individuals**, and **one contextual case**, while noting overlap and directional-sharing caveats for some entries.
+KSUALPRs reports **76 named individuals**, **38 additional unspecified individuals**, and **one contextual case** in its source table, with overlap and directional-sharing notes where applicable. Its headline states that **70** of approximately **113** confirmed network abusers/stalkers in the review had access to KSU's 49 cameras through Flock sharing.
 
-The cross-reference links:
+For agencies where the January 22 KSU export lists **Kennesaw State University** or **Kennesaw State University Raven** under `Networks I'm Sharing`, the cited cases document Flock/LPR searches, access, discipline, or criminal investigations involving personnel at organizations with KSU network access. Network Audit records can identify whether and which searches queried KSU cameras.
 
-1. the Flock export documents whether KSU shared one or both KSU networks with an organization; and
-2. a separate public record documents misuse, alleged misuse, discipline, resignation, arrest, or prosecution involving that organization's LPR/Flock access.
+### Georgia agencies
 
-The KSUALPRs post contains the broader national cross-reference. The examples below show several Georgia relationships that can be independently followed through the KSU sharing report and government records.
+| Agency | Documented misuse/search activity in KSUALPRs source table | Outcome/status reported |
+|---|---|---|
+| DeKalb County Police | Sgt. Kabiru Salawu: personal-use Flock searches; eight additional officers were suspended in a separate audit, including five for searches without a legitimate law-enforcement purpose | Fired/arrested; suspensions |
+| Hall County Sheriff's Office | Seven named deputies/investigators connected to non-law-enforcement, personal, or off-duty searches | Firings/resignations; GBI referrals |
+| Savannah Police | Donald Phillips, Marquis Dillard, Calandic Thomas, and Matthew Rich; source reporting also identified additional officers/staff in the same probe | Fired/charged; additional personnel placed on leave or investigated |
+| Richmond County Sheriff's Office | Sean Morrow, Jose Ferrer, Jaquarius Yarbrough, Curtis Hopkins, John McKenzie, and Joshua Johnson; cases include stalking and repeated non-law-enforcement searches | Firings, arrests, criminal charges |
+| Albany Police | Isaac Whitus, Brittney Smith, Nicholas Richardson, Jade Jackson, and Tytianna Davis | Fired/arrested; misuse and oath-of-office charges |
+| Bibb County Sheriff's Office | Tony Lewis, Joseph Callaway, and Coznavian Stubbs; alleged tracking of romantic partners | Charged |
+| Gwinnett County Police | Renee Downer, Derric Holmes, and Matthew Lay; cases include tracking an ex-partner and misuse counts involving plate data | Arrest/firings/charges |
+| Habersham County Sheriff's Office | Jonathan Thomas and Christian Brewer; alleged tracking of people with whom they had relationships | Fired/charged or arrested |
+| Braselton Police | Chief Michael Steffman; separate unnamed officer also cited in later misuse reporting | Arrest/resignation; separate firing/referral |
+| Alpharetta Police | Dustin Bozzo; dozens of searches tied to a former partner and perceived rival | Resigned; criminal investigation |
+| Conyers Police | RTCC supervisor Paige Forte; more than 30 Flock accesses were identified in the GBI investigation as non-law-enforcement use | Fired/charged |
+| Athens-Clarke County Police | Intelligence analyst Nick Barker; repeated tracking of an ex-wife | Fired; GBI referral |
+| Dallas Police | Former 911 director Heidi Taylor; non-law-enforcement Flock access during 2024-2025 | Arrested/charged |
+| Coffee County Sheriff's Office | Former deputy Chris Rozar; stalking-related Flock misuse | Charged/resigned |
+| Colquitt County Sheriff's Office | Former deputy Bentley Hughes; Flock misuse | Arrested; multiple charges |
+| Emerson Police | Former officer Anthony Trapani; Flock misuse associated with two departments | Charged |
+| Clayton County Sheriff's Office | Deputy Errol Farrell; improper Flock searches | Arrested/charged |
+| Covington Police | Former officer Michael Canty; Flock misuse | Arrested |
+| Greene County Sheriff's Office | Deputy Quin'sha Goss; personal-use tracking over a period of months | Fired/arrested |
+| Henry County Police | Officer Patrick Isbell; non-law-enforcement use of plate data | Fired/charged |
+| Milledgeville Police | Major Brandon Sellers; misuse of Flock data | Fired/charged |
+| Echols County Sheriff's Office | Anna Altobello; searches involving people she knew personally | Arrested; multiple charges |
+| Dunwoody Police | Officer Jessica Preston; plate lookup at a colleague's request | Fired |
+| Sandy Springs Police | Reserve Sgt. Francis Esposito; transferred Flock data to a private company where he also worked | Fired |
+| Polk County Police / Cedartown Police | Former officer Tracey Royston; non-law-enforcement access to Cedartown Flock during 2024-2025 | Arrested; four counts reported |
+| Georgia Department of Corrections Intelligence Unit | Special Agent in Charge Robert Keim; GBI stated preliminary information indicated use of the GDC Flock system for a non-law-enforcement purpose | Arrested/charged |
+| Coweta County Sheriff's Office | Three employees resigned during a Flock audit | Resigned |
+| Fayetteville Police | Three officers reportedly searched themselves, friends, or family | Fired; criminal investigation |
+| Peachtree City Police | Two officers connected to misuse investigations | No longer employed; cases referred to GBI |
+| Tift County Sheriff's Office | Deputy ran searches on himself | Demoted; data access revoked |
+| East Point Police | Personal Flock searches by an officer | Internal action reported |
+| Union City Police | Officer subject to a Flock misuse investigation | Forced resignation reported |
+| University of Georgia Police | Civilian employee used Flock for off-campus personal-interest lookups | Demoted; suspended without pay |
+| Chatham County Police | Officer resigned after questioning concerning Flock misuse in late 2024-early 2025 | Resigned |
 
-### Albany Police Department
-
-The January 22, 2026 KSU report lists both KSU networks as shared with Albany Police.
-
-On July 6, 2026, GBI announced the arrests of five former Albany Police officers following an investigation into use of retained Flock license-plate data for non-law-enforcement purposes.
+Primary Georgia records independently confirm several of the cases above. GBI states that an Albany Police internal audit found multiple former officers accessed retained Flock data for non-law-enforcement purposes; that four former Savannah Police employees accessed Flock for non-law-enforcement purposes; that Conyers Police supervisor Paige Forte accessed Flock more than 30 times for non-law-enforcement purposes; and that preliminary information indicated GDC Special Agent in Charge Robert Keim used the GDC Flock system for a non-law-enforcement purpose.
 
 Sources:
 
-- [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Albany Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-07-06/gbi-arrests-five-former-albany-police-department-officers-misuse-license)
-
-### Savannah Police Department
-
-The KSU report lists both KSU networks as shared with Savannah Police.
-
-On August 21, 2026, GBI announced charges against four former Savannah Police employees after an investigation into alleged access to Flock for non-law-enforcement purposes.
-
-Sources:
-
-- [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Savannah Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-08-21/gbi-arrests-four-former-savannah-police-department-employees-misuse)
-
-### Conyers Police Department
-
-The KSU report lists both KSU networks as shared with Conyers Police.
-
-On July 23, 2026, GBI announced that a Conyers Police dispatcher supervisor had been charged following an investigation in which preliminary information indicated more than 30 accesses to Flock between April and July 2026 for non-law-enforcement purposes.
-
-Sources:
-
-- [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Conyers Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-07-23/gbi-arrests-conyers-police-department-employee-misuse-license-plate)
-
-### Georgia Department of Corrections
-
-The KSU report lists both KSU networks as shared with the Georgia Department of Corrections Intelligence Unit.
-
-On September 1, 2026, GBI announced that a GDC Special Agent in Charge had been charged with misuse of a license plate reader system after preliminary information indicated use of the GDC Flock system for a non-law-enforcement purpose.
-
-Sources:
-
-- [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Georgia Department of Corrections Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-09-01/gbi-arrests-gdc-special-agent-charge-misuse-license-plate-reader-system)
 
-### Other Georgia agencies in the KSUALPRs cross-reference
+### Interstate sharing
 
-The September 17 KSUALPRs review also includes cases involving agencies such as DeKalb County Police, Hall County Sheriff's Office, Gwinnett County Police, Richmond County Sheriff's Office, Bibb County Sheriff's Office, Habersham County Sheriff's Office, Alpharetta Police, Sandy Springs Police, Henry County Police, Clayton County Sheriff's Office, Peachtree City Police, and others.
+The KSUALPRs source table also documents misuse cases involving KSU-sharing agencies in South Carolina, Florida, Texas, Illinois, Missouri, Kentucky, Tennessee, Wisconsin, and other states. Reported cases include repeated personal searches, stalking-related queries, unauthorized searches, login sharing, and non-law-enforcement use.
 
-The January 22 KSU sharing export should be checked row-by-row for the direction and scope of each relationship. Where KSU's network appears under `Networks I'm Sharing`, the export documents that KSU had configured outbound sharing to that organization at the time of the report.
+The January 22 KSU sharing export should be paired with the KSUALPRs case table to identify which agencies received KSU network access at the time of the export. Directional-only relationships should be kept separate from agencies that received KSU data.
 
-### Audit relevance
+### Network Audit records
 
-The misuse cases make historical Network Audit records important for determining whether particular outside-agency searches queried the KSU network. KSU's April 2026 Legal Affairs response shows that at least some agency-level query history can be recovered through Network Audit even when KSU does not possess the individual user's name or plate searched.
+KSU's April 8, 2026 Legal Affairs response states that Flock **Network Audit** can show whether and when an outside-agency search queried the KSU network.
+
+Records releases should therefore include:
+
+- KSU Network Audit logs for every agency in the KSUALPRs misuse cross-reference that received KSU network access
+- date and time of each query against the KSU network
+- requesting organization
+- network queried
+- search reason or audit reason fields available to KSU
+- corresponding user-level audit records from the outside agency where KSU cannot identify the individual user
+- corresponding plate/search terms from the outside agency where legally releasable
+- historical KSU sharing exports showing when access was added, removed, or changed
+
+This record set can distinguish configured access from actual use and identify whether and which documented misuse searches queried KSU cameras.
 
 ---
 
@@ -1632,13 +1637,12 @@ See:
 - KSU Network Audit logs involving Marietta Police
 - KSU Network Audit logs involving Cobb County Police
 - KSU Network Audit logs involving GBI
-- KSU Network Audit logs involving Georgia Department of Corrections
-- KSU Network Audit logs involving Albany Police
-- KSU Network Audit logs involving Savannah Police
-- KSU Network Audit logs involving Conyers Police
 - KSU Network Audit logs involving Flock City PD - Law Enforcement Demo
-- KSU Network Audit logs for agencies identified in the KSUALPRs September 17, 2026 misuse cross-reference
-- corresponding outside-agency audit or user records where KSU cannot identify the individual user or plate searched
+- KSU Network Audit logs for every agency in the KSUALPRs September 17, 2026 misuse cross-reference that received KSU network access
+- complete agency/date query history for Georgia Department of Corrections, Albany Police, Savannah Police, Conyers Police, DeKalb County Police, Hall County Sheriff's Office, Gwinnett County Police, Richmond County Sheriff's Office, and other documented misuse-linked sharing partners
+- corresponding outside-agency user audit records where KSU cannot identify the individual user
+- corresponding outside-agency plate/search fields where releasable
+- historical Network Audit exports sufficient to cover the date range of each cited misuse case
 
 ### Sharing governance
 
