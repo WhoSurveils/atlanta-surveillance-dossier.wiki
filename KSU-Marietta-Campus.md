@@ -631,6 +631,86 @@ KSU's VMS End User Guide states that the specific VMS manufacturer and software 
 
 ---
 
+
+## Camera manufacturers and approved models
+
+KSU Public Safety maintains the approved surveillance-camera equipment environment used with the university VMS.
+
+The VMS End User Guide states that specific surveillance-camera manufacturers and models are designated by the Department of Public Safety and University Police for particular applications and environments.
+
+The guide also states that the current approved equipment and software list is maintained by KSU and can be provided to university department heads or their designees.
+
+Source:
+
+- [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
+
+### Axis Communications
+
+Axis-branded cameras have been observed in KSU hallways and on building exteriors.
+
+The public KSU records located so far do not identify the corresponding Axis model numbers or provide a current Axis-specific asset inventory.
+
+KSU's June 12, 2026 active-agency contract list does not contain a standalone contract entry naming Axis Communications or a contract specifically titled for surveillance cameras.
+
+Source:
+
+- [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/accounting-operations/contract-management/docs/expanded-university-contracts.pdf)
+
+KSU's VMS procurement procedures allow approved surveillance equipment and installation work to be obtained through Georgia state contracts, KSU contracts, and project purchase orders. A camera manufacturer therefore may appear in purchase orders, quotes, integrator records, construction schedules, or equipment inventories rather than as a standalone university contract.
+
+Source:
+
+- [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
+
+---
+
+## Camera procurement and lifecycle records
+
+KSU's VMS procedures establish a procurement trail for fixed surveillance-camera installations.
+
+Public Safety can generate installation quotes covering:
+
+- camera equipment
+- VMS licensing
+- server or storage costs
+- network cabling
+- installation
+- related UITS technology approval
+
+The installation process can generate one or more purchase orders.
+
+For larger enterprise, auxiliary, or construction installations, the designated surveillance vendor or integrator can also provide floorplans or elevation drawings showing proposed camera locations and network termination points.
+
+Source:
+
+- [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
+
+KSU's September 2024 Video Monitoring Standard requires new and replacement cameras to remain compatible with the university enterprise security-camera infrastructure and references continued use of vendor contracts for camera procurement and support.
+
+Source:
+
+- [KSU Video Monitoring Standard](https://campus.kennesaw.edu/offices-services/uits/docs/standards-procedures/video-monitoring-standard-09-2024.pdf)
+
+Public Safety also manages camera firmware and replacement for supported camera brands and models. Cameras that become unsupported because of age, firmware limits, hardware limits, or VMS compatibility can generate replacement notices, quotes, purchase orders, and service records.
+
+These records can identify current and historical camera manufacturers and models even where the public VMS documentation does not name them.
+
+---
+
+## Historical camera inventory
+
+A 2012 KSU Sentinel report described more than **500 security cameras** at Kennesaw State University while the university was moving from multiple analog-camera environments toward centralized IP video management.
+
+Source:
+
+- [KSU Sentinel — November 20, 2012](https://soar.kennesaw.edu/bitstream/handle/11360/1614/ks5101-20121120.pdf?isAllowed=y&sequence=1)
+
+The figure is historical and predates later campus expansion and consolidation.
+
+A current KSU-wide fixed-camera count has not been located in the public records reviewed.
+
+---
+
 ## VMS access
 
 KSU's VMS documentation restricts access to approved personnel.
@@ -640,6 +720,21 @@ Depending on authorization, users may be able to:
 - view live cameras
 - view archived footage
 - record or copy archived footage
+
+
+KSU organizes VMS cameras into partitions and areas that determine which users or user groups can access particular sets of cameras.
+
+The VMS guide documents access levels that include:
+
+| Authorized user | Documented capability |
+|---|---|
+| Approved university-affiliated personnel | Live viewing |
+| Approved KSU employees | Live and archived viewing |
+| Approved full-time supervisory or managerial employees | Live viewing, archived viewing, and copying/exporting archived footage |
+
+Source:
+
+- [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
 
 The Video Monitoring Standard states that live-view requests must be approved and tied to the requesting unit's area of responsibility or another approved purpose.
 
@@ -759,9 +854,38 @@ It also does not establish Raven's KSU configuration.
 
 ---
 
+
+## Public-convenience and construction cameras
+
+KSU's VMS documentation separately recognizes **public convenience cameras** used for functions such as construction progress, weather, traffic, or similar public-information purposes.
+
+These cameras are distinguished from ordinary security-surveillance cameras in the VMS documentation.
+
+Source:
+
+- [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
+
+KSU Broadcast Services also advertises **24/7 live streaming for construction cameras**.
+
+Source:
+
+- [KSU Broadcast Services](https://ksutv.kennesaw.edu/services.php)
+
+Where identified, these systems should be tracked separately from the university security-camera inventory.
+
+---
+
 ## Marietta Campus video surveillance
 
 Several public KSU records identify surveillance at specific Marietta Campus locations.
+
+
+KSU also documented expanded security-camera coverage in all five university parking decks by 2017. Current annual security reporting continues to identify most parking decks among campus locations protected by security cameras.
+
+Source:
+
+- [KSU — Public Safety and University Police Named Nation's Top Safety Department](https://www.kennesaw.edu/news/stories/2017/campus_safety_award.php)
+
 
 ### Housing
 
@@ -837,6 +961,31 @@ Sources:
 
 - [KSU Public Safety — About](https://www.kennesaw.edu/public-safety-police/about/index.php)
 - [KSU Annual Security and Fire Safety Reports](https://www.kennesaw.edu/public-safety-police/clery-act/index.php)
+
+---
+
+
+## Security screening equipment
+
+KSU procurement records identify **CEIA USA Ltd.** under contract **22-02316** for metal detectors.
+
+The procurement reference is:
+
+**54300-eRFQ-000000272-2022**
+
+The June 12, 2026 active-contract list showed the agreement through June 30, 2026.
+
+Source:
+
+- [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/accounting-operations/contract-management/docs/expanded-university-contracts.pdf)
+
+An earlier KSU agency-contract list identified the equipment as **CEIA OPENGATE Metal Detectors**.
+
+Source:
+
+- [KSU Agency Contract List](https://fiscalservices.kennesaw.edu/docs/agency_contract_list.pdf)
+
+A post-June 2026 renewal or successor screening-equipment contract has not been located.
 
 ---
 
@@ -1176,6 +1325,8 @@ Source:
 
 This documents historical deployment.
 
+The current 2026 body-worn-camera manufacturer, model, camera quantity, evidence-management platform, and replacement cycle are not identified in the public KSU records located.
+
 USG's current retention schedule requires vehicle/body-worn recordings to be retained for at least **180 days**, with longer retention for footage connected to investigations, accidents, detainments, or use of force.
 
 Source:
@@ -1281,6 +1432,35 @@ This award is separate from KSU's:
 The two projects should not be combined.
 
 The Flock sharing records nevertheless document network sharing between Marietta Police and KSU.
+
+---
+
+
+## Documented surveillance-system inventory
+
+| System | Operator / administrator | Vendor / platform | Documentary status |
+|---|---|---|---|
+| Enterprise fixed IP surveillance cameras | KSU DPS/UP | Approved manufacturer/model list maintained internally | Confirmed |
+| Video Management System | KSU DPS/UP | Manufacturer/version designated internally | Confirmed |
+| Axis fixed cameras | KSU | Axis observed on campus; documentary model identification pending | Observed / records pending |
+| Housing cameras | KSU / Housing | Manufacturer not publicly identified | Confirmed |
+| Parking-deck cameras | KSU DPS/UP | Manufacturer not publicly identified | Confirmed |
+| Interior and building cameras | KSU DPS/UP | Manufacturer/model not publicly identified | Confirmed |
+| AI Lab cameras | KSU | Manufacturer not publicly identified | Confirmed |
+| K-Space camera | KSU | Manufacturer not publicly identified | Confirmed |
+| Audio-capable VMS cameras | KSU DPS/UP | Approved capability; enabled-camera inventory not public | Capability confirmed |
+| Public-convenience / construction cameras | KSU | Manufacturer not publicly identified | Confirmed category |
+| Police ALPR | KSU Police | Flock Safety Falcon environment | Confirmed |
+| Acoustic detection | KSU Police | Flock Raven | Confirmed |
+| Parking LPR | KSU Parking | Current camera hardware unidentified | Confirmed |
+| Parking software / RoVR | KSU Parking | T2 Systems | Confirmed through June 2026 contract snapshot |
+| Electronic access control | KSU | Salto Systems | Confirmed |
+| Body-worn cameras | KSU Police | Current vendor/model unidentified | Confirmed deployment |
+| LiveSafe / SafeWalk | KSU Public Safety | LiveSafe | Confirmed |
+| Emergency call boxes | KSU Public Safety | Current hardware vendor unidentified | Confirmed |
+| Panic / duress systems | KSU Public Safety | Current hardware inventory unidentified | Confirmed |
+| Security screening | KSU | CEIA OPENGATE | Procurement documented |
+| Police records management | KSU Police | End2End Public Safety / ARMS | Confirmed through June 30, 2027 |
 
 ---
 
@@ -1767,17 +1947,24 @@ The current public KSUALPRs manifest lists January 22, 2026 as the KSU report. A
 
 ### Video surveillance
 
-- complete Marietta Campus camera inventory
-- current VMS manufacturer and software version designated by DPS/UP
-- current DPS/UP-designated VMS installation/maintenance vendor or integrator
-- camera manufacturers and models
-- camera counts by building
-- current VMS user/role list
+- current approved surveillance-camera equipment list, including manufacturer, model, hardware revision, approved application, and replacement model
+- complete KSU and Marietta Campus fixed-camera asset inventories
+- current camera count by campus and building
+- Axis Communications camera models currently deployed on KSU property
+- Axis purchase orders, quotes, invoices, warranty records, repair records, firmware-maintenance records, and end-of-support notices
+- current VMS manufacturer, product name, software version, server architecture, licensing records, and maintenance agreement
+- current DPS/UP-designated surveillance-camera installation and maintenance vendors or integrators
+- state-contract or KSU-contract identifiers used for surveillance-camera procurement
+- camera installation request forms, technology approvals, quotes, equipment schedules, floorplans, elevation drawings, and closeout/as-built records
+- historical camera end-of-support and replacement notices
+- camera counts for housing, parking decks, elevators, entrances, telecommunications rooms, laboratories, and departmental installations
+- current VMS user-role and partition listing without authentication credentials
 - current ordinary-camera retention implementation
 - reconciliation of KSU's published 12-day minimum with the USG 30-day schedule
 - departments using extended retention
 - departments using cloud video storage
-- current audio-capable camera inventory
+- current audio-capable camera inventory and approval records
+- inventory of public-convenience and construction cameras where maintained separately from the security VMS
 
 ### Construction records
 
@@ -1819,8 +2006,12 @@ Because USG requires as-built plans, layouts, and specifications to be retained 
 - current body-worn-camera vendor
 - current body-camera model
 - current body-camera inventory
+- current body-camera evidence-management platform
 - current body-camera replacement cycle
-- documented interfaces between ARMS RMS, CAD, VMS, body cameras, or Flock
+- emergency call-box manufacturer/model inventory and maintenance records
+- panic/duress alarm manufacturer/model inventory and deployment list
+- post-June 2026 CEIA OPENGATE renewal or successor screening-equipment agreement
+- documented interfaces between ARMS RMS, CAD, VMS, body cameras, Flock, parking LPR, Salto access control, emergency call boxes, or other Public Safety systems
 
 The End2End Public Safety / ARMS support contract is resolved in the public active-contract list through **June 30, 2027**.
 
