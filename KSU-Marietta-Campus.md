@@ -2,13 +2,51 @@
 
 > Regional surveillance connection involving Kennesaw State University, the Marietta Campus, Flock Safety, and Atlanta-area public-safety agencies.
 
+<p align="center">
+  <img src="assets/ksu-flock-falcon.png" alt="Known KSU Flock Falcon camera on campus infrastructure" width="760">
+</p>
+
+<p align="center"><sub><b>Known KSU Flock Falcon installation.</b> Image published by <a href="https://ksualprs.com/">KSUALPRs</a>. <a href="https://ksualprs.com/">Source</a>.</sub></p>
+
+**Jump to:** [Scope](#scope) · [Flock ALPR](#flock-safety-alpr-network) · [Raven](#flock-raven) · [Sharing](#flock-sharing-data) · [Video](#video-management-system) · [Door access](#electronic-door-access) · [Law](#state--federal-law) · [Open leads](#open-leads) · [Records](#records)
+
+## At a glance
+
+| Area | Documented public record |
+|---|---|
+| Primary operator | Kennesaw State University Department of Public Safety and University Police |
+| Flock ALPR deployment | **49 KSU-wide ALPRs** listed by EFF's Atlas of Surveillance as of September 2025 |
+| Public device mapping | **33 of 49 ALPR locations** and **26 Raven locations** mapped by KSUALPRs |
+| Raven project funding | **$642,213** Georgia award for the **KSU Flock-Raven Safety System** |
+| Documented Flock sharing | Atlanta Police, Marietta Police, Cobb County Police, Georgia agencies, federal organizations, and out-of-state agencies |
+| Other documented KSU systems | University VMS, Salto electronic access control, parking LPR, body-worn cameras, LiveSafe, and emergency-notification systems |
+
+---
+
 ## Research credit
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://github.com/ksualprs.png?size=200" alt="KSUALPRs logo" width="190"><br>
+<b><a href="https://ksualprs.com/">KSUALPRs</a></b><br>
+<sub>Student-led KSU surveillance research, public-records work, device mapping, and source preservation. <a href="https://github.com/ksualprs/flock-sharing-data">GitHub</a>.</sub>
+</td>
+<td align="center" width="50%">
+<img src="assets/eff-logo.png" alt="Electronic Frontier Foundation logo" width="190"><br>
+<b><a href="https://www.eff.org/">Electronic Frontier Foundation</a></b><br>
+<sub>EFF's Atlas of Surveillance provides a key independent public reference for KSU Police's documented ALPR deployment. <a href="https://github.com/EFForg">GitHub</a>.</sub>
+</td>
+</tr>
+</table>
+
+**Logo/trademark note:** Organization names and logos are trademarks of their respective owners. Images above are included solely to identify and credit documented research and source organizations discussed on this page.
 
 This sub-dossier was inspired by the investigation published by [KSUALPRs](https://ksualprs.com/).
 
-KSUALPRs has documented Kennesaw State University's Flock Safety deployment, mapped known ALPR and Raven devices, obtained KSU public records, and published Flock network-sharing data.
+KSUALPRs has documented Kennesaw State University's Flock Safety deployment, mapped known ALPR and Raven devices, obtained KSU public records, and published Flock network-sharing data. The project has done substantial public-interest documentation work on KSU's surveillance environment and materially advanced the public record.
 
-KSUALPRs provides core source material for this sub-dossier, including public-records releases, device mapping, Flock network-sharing exports, and reporting on KSU's deployment. This page cites KSUALPRs directly where its reporting or preserved records are the source and links underlying KSU, University System of Georgia, Georgia government, federal, EFF, Flock, and other primary records where available.
+KSUALPRs provides core source material for this sub-dossier, including public-records releases, device mapping, Flock network-sharing exports, and reporting on KSU's deployment. This page cites KSUALPRs directly where its reporting or preserved records are the source and links underlying KSU, University System of Georgia, Georgia government, federal, EFF, Flock, and other primary records where available. EFF's [Atlas of Surveillance](https://www.atlasofsurveillance.org/) also serves as an important public reference, especially for the documented KSU-wide ALPR count and national context.
 
 Key KSUALPRs resources:
 
@@ -69,7 +107,7 @@ Technical Services manages or supports:
 - Marietta Campus emergency call boxes
 - panic and duress alarm components
 
-Sources:
+**Sources**
 
 - [KSU Public Safety](https://campus.kennesaw.edu/offices-services/public-safety-police/)
 - [KSU Public Safety — About](https://www.kennesaw.edu/public-safety-police/about/index.php)
@@ -83,7 +121,7 @@ KSU identifies the Department of Public Safety and University Police location on
 
 KSU's Annual Security and Fire Safety reporting also identifies the Marietta police location in Norton Hall.
 
-Sources:
+**Sources**
 
 - [KSU Public Safety](https://campus.kennesaw.edu/offices-services/public-safety-police/)
 - [KSU Clery Act and Campus Security](https://campus.kennesaw.edu/faculty-staff/human-resources/clery-act.php)
@@ -98,12 +136,12 @@ The [EFF Atlas of Surveillance](https://www.atlasofsurveillance.org/a/GA0331200A
 
 EFF traces that figure to a Flock shared-device list obtained through a public-records request to the Pittsboro Police Department in Indiana.
 
-Sources:
+**Sources**
 
 - [EFF Atlas of Surveillance — Kennesaw State University Police](https://www.atlasofsurveillance.org/a/GA0331200ALPR)
 - [Pittsboro Police Department Flock Shared-Device List](https://www.documentcloud.org/documents/26182924-pittsboro-police-department-flock-safety-shared-devices-list/)
 
-The 49-camera figure is KSU-wide. The public source set does not yet allocate all 49 devices between the Kennesaw and Marietta campuses. KSUALPRs has mapped 33 known ALPR locations across the two campuses.
+The 49-camera figure is KSU-wide. The public source set does not yet allocate all 49 devices between the Kennesaw and Marietta campuses. KSUALPRs has mapped 33 known ALPR locations across the two campuses. Taken together, EFF's Atlas entry and KSUALPRs' location work provide the current public baseline for this dossier's KSU ALPR coverage.
 
 ---
 
@@ -119,11 +157,11 @@ The map currently reports:
 
 The map distinguishes identified Kennesaw Campus and Marietta Campus devices.
 
-The KSUALPRs map is an investigative mapping project.
+The KSUALPRs map is an investigative mapping project and a significant public-interest documentation effort.
 
-It is not an official KSU equipment inventory.
+It is not an official KSU equipment inventory, but it is one of the most useful public references currently available for campus-level placement detail.
 
-See:
+**See also**
 
 - [KSUALPRs Map](https://ksualprs.com/map/)
 - [Flock Safety and LPR](Flock-Safety-and-LPR)
@@ -131,6 +169,12 @@ See:
 ---
 
 ## Flock Raven
+
+<p align="center">
+  <img src="assets/ksu-flock-raven.png" alt="Known KSU Flock Raven device" width="360">
+</p>
+
+<p align="center"><sub><b>Known KSU Flock Raven installation.</b> Image published by <a href="https://ksualprs.com/">KSUALPRs</a>. <a href="https://ksualprs.com/map/">KSUALPRs map</a>.</sub></p>
 
 Georgia's Governor's Office of Planning and Budget lists a **$642,213** award for:
 
@@ -140,7 +184,7 @@ Recipient:
 
 **Kennesaw State University Research and Service Foundation**
 
-Source:
+**Source**
 
 - [Georgia OPB — Public Safety and Community Violence Reduction Grant](https://opb.georgia.gov/public-safety-and-community-violence-reduction-grant-0)
 
@@ -150,7 +194,7 @@ The January 22, 2026 KSU Flock sharing report identifies a separate network name
 
 **Kennesaw State University Raven**
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -177,7 +221,7 @@ KSUALPRs has also documented Flock's 2025 introduction of a human-distress detec
 
 Flock's current 2026 product description refers to Raven as **Gunshot Detection**. Flock states that the system analyzes short rolling audio windows on-device for qualifying sound events and that a limited human-distress detection pilot was later removed.
 
-Sources:
+**Sources**
 
 - [KSUALPRs — KSU ALPR and Raven Map](https://ksualprs.com/map/)
 - [KSUALPRs](https://ksualprs.com/)
@@ -197,7 +241,7 @@ The repository retains the original Flock report fields:
 - `Networks Shared With Me`
 - `Networks I'm Sharing`
 
-Source:
+**Source**
 
 - [KSUALPRs Flock Sharing Repository](https://github.com/ksualprs/flock-sharing-data)
 
@@ -234,7 +278,7 @@ The same row lists:
 
 under `Networks I'm Sharing`.
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -252,7 +296,7 @@ It does not establish:
 
 The appearance of a Flock network named **Atlanta GA PD - Genetec** does not establish direct KSU integration with APD's Genetec environment.
 
-See:
+**See also**
 
 - [Atlanta Police Department](Atlanta-Police-Department)
 - [Flock Safety and LPR](Flock-Safety-and-LPR)
@@ -282,7 +326,7 @@ The same row lists:
 
 under KSU's shared networks.
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -290,7 +334,7 @@ KSUALPRs also preserves a separate **Marietta Police Flock sharing report dated 
 
 That report provides a second record of reciprocal KSU-Marietta Flock sharing.
 
-Source:
+**Source**
 
 - [Marietta Police Flock Sharing Report — April 9, 2026](https://github.com/ksualprs/flock-sharing-data/blob/main/reports/marietta-ga-pd/2026-04-09.csv)
 
@@ -317,7 +361,7 @@ Both:
 
 are listed under KSU's outbound sharing.
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -336,7 +380,7 @@ Selected entries include:
 | Georgia Department of Corrections Intelligence Unit | Kennesaw State University; Kennesaw State University Raven |
 | Georgia Department of Natural Resources | Kennesaw State University; Kennesaw State University Raven |
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -358,7 +402,7 @@ Selected entries include:
 | Tennessee Valley Authority Police | Kennesaw State University; Kennesaw State University Raven |
 | Wright-Patterson Air Force Base | Kennesaw State University |
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -382,7 +426,7 @@ Examples include:
 - University of Central Missouri Police
 - other state and local agencies
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -411,7 +455,7 @@ The same row lists:
 
 under `Networks I'm Sharing`.
 
-Source:
+**Source**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -445,7 +489,7 @@ KSU also stated that the information available to it would not show:
 
 KSU stated that it did not possess those details and that they would have to be obtained from Milwaukee Police Department.
 
-Source:
+**Source**
 
 - [KSU Legal Affairs Open Records Response — April 8, 2026](https://ksualprs.com/uploads/petition/asklegal-mail1.jpg)
 
@@ -457,7 +501,7 @@ It also establishes limits KSU said applied to the information available through
 
 KSUALPRs has separately reported on the scale and visibility of external searches involving KSU's Flock network. In its September 12, 2026 data-security analysis, KSUALPRs reports that KSU cameras were being queried at roughly **two million searches per month** and that changes to Flock's external-access logging limited KSU's ability to identify the individual outside user, plate searched, or purpose of those searches.
 
-Source:
+**Source**
 
 - [KSUALPRs — Flock Safety and KSU's Data Security Policy](https://ksualprs.com/blog/data-security-policy/)
 
@@ -471,7 +515,7 @@ The monthly search volume, historical changes to external-audit visibility, and 
 
 KSUALPRs published **Misuse Cases Involving KSU Cameras** on September 17, 2026. The page compiles documented LPR/Flock misuse cases involving agencies connected to KSU's sharing environment and links the underlying reporting, public records, and government releases used for each entry.
 
-Source:
+**Source**
 
 - [KSUALPRs — Misuse Cases Involving KSU Cameras](https://ksualprs.com/blog/misuse-cases/)
 
@@ -494,7 +538,7 @@ The KSU report lists KSU networks as shared with Albany Police.
 
 On July 6, 2026, GBI announced the arrests of five former Albany Police officers following an investigation into use of retained Flock license-plate data for non-law-enforcement purposes.
 
-Sources:
+**Sources**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Albany Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-07-06/gbi-arrests-five-former-albany-police-department-officers-misuse-license)
@@ -505,7 +549,7 @@ The KSU report lists KSU networks as shared with Savannah Police.
 
 On August 21, 2026, GBI announced charges against four former Savannah Police employees after an investigation into alleged access to Flock for non-law-enforcement purposes.
 
-Sources:
+**Sources**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Savannah Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-08-21/gbi-arrests-four-former-savannah-police-department-employees-misuse)
@@ -516,7 +560,7 @@ The KSU report lists KSU networks as shared with Conyers Police.
 
 On July 23, 2026, GBI announced that a Conyers Police dispatcher supervisor had been charged following an investigation in which preliminary information indicated more than 30 accesses to Flock between April and July 2026 for non-law-enforcement purposes.
 
-Sources:
+**Sources**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Conyers Police Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-07-23/gbi-arrests-conyers-police-department-employee-misuse-license-plate)
@@ -527,7 +571,7 @@ The KSU report lists KSU networks as shared with the Georgia Department of Corre
 
 On September 1, 2026, GBI announced that a GDC Special Agent in Charge had been charged with misuse of a license plate reader system after preliminary information indicated use of the GDC Flock system for a non-law-enforcement purpose.
 
-Sources:
+**Sources**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 - [GBI — Georgia Department of Corrections Flock Misuse Case](https://gbi.georgia.gov/press-releases/2026-09-01/gbi-arrests-gdc-special-agent-charge-misuse-license-plate-reader-system)
@@ -548,7 +592,7 @@ KSU departments may request:
 - access to existing cameras
 - VMS client software
 
-Sources:
+**Sources**
 
 - [KSU Public Safety Services](https://campus.kennesaw.edu/offices-services/public-safety-police/services/)
 - [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
@@ -576,7 +620,7 @@ The VMS guide states that remote access outside the normally provisioned VMS fun
 
 KSU Public Safety reviews identified VMS client installations annually.
 
-Sources:
+**Sources**
 
 - [KSU Video Monitoring Standard](https://campus.kennesaw.edu/offices-services/uits/docs/standards-procedures/video-monitoring-standard-09-2024.pdf)
 - [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
@@ -603,7 +647,7 @@ Minimum recommended standards include cameras at or covering:
 | High-value physical assets | Camera at entry points |
 | High-value financial areas | Coverage based on transaction, processing, and storage locations |
 
-Source:
+**Source**
 
 - [KSU Design and Construction Standards — Section 28 2000 Video Surveillance](https://campus.kennesaw.edu/offices-services/planning-construction/docs/d-c-standards-and-appendix-combined.pdf)
 
@@ -628,7 +672,7 @@ Departments may request longer retention when funding is available.
 
 The guide permits funded cloud storage instead of, or in addition to, KSU-maintained storage.
 
-Sources:
+**Sources**
 
 - [KSU Video Monitoring Standard](https://campus.kennesaw.edu/offices-services/uits/docs/standards-procedures/video-monitoring-standard-09-2024.pdf)
 - [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
@@ -643,13 +687,13 @@ The current University System of Georgia records-retention schedule separately l
 | Vehicle or body-worn video | 180 days |
 | Video related to an investigation, accident, detainment, or use of force | 30 months or until final adjudication |
 
-Source:
+**Source**
 
 - [USG Records Retention — Police, Security and Safety](https://www.usg.edu/records-management/schedules/all-schedules/)
 
 KSU's own privacy notice states that KSU keeps collected data for the periods specified in USG records-retention schedules.
 
-Source:
+**Source**
 
 - [KSU Privacy and Legal Notice](https://www.kennesaw.edu/privacy-statement.php)
 
@@ -667,7 +711,7 @@ The guide requires Department of Public Safety and University Police approval be
 
 If audio recording is used, the guide requires signage informing people that they may be subject to video and audio monitoring.
 
-Source:
+**Source**
 
 - [KSU VMS End User Guide](https://campus.kennesaw.edu/offices-services/public-safety-police/services/docs/video-management-user-guide.pdf)
 
@@ -685,7 +729,7 @@ KSU Housing currently states:
 
 > All housing communities are protected by 24-hour video surveillance.
 
-Source:
+**Source**
 
 - [KSU Housing — Residential Living](https://campus.kennesaw.edu/offices-services/housing/life/)
 
@@ -697,7 +741,7 @@ Current Marietta Campus housing communities include:
 - University Commons
 - University Courtyard
 
-Source:
+**Source**
 
 - [KSU Housing — Marietta Campus Communities](https://campus.kennesaw.edu/offices-services/housing/move-in/maps.php)
 
@@ -719,7 +763,7 @@ Room Q 308**
 
 KSU states that the MakerSpace contains a camera that records activities in the room.
 
-Source:
+**Source**
 
 - [KSU K-Space MakerSpace](https://campus.kennesaw.edu/colleges-departments/spceet/k-space-makerspace/)
 
@@ -733,7 +777,7 @@ Room 160**
 
 The current lab page states that security cameras are in use inside the KSU AI Lab.
 
-Source:
+**Source**
 
 - [KSU AI Lab](https://campus.kennesaw.edu/offices-services/uits/services/research-services/ai-lab.php)
 
@@ -751,7 +795,7 @@ KSU's Annual Security and Fire Safety reporting describes emergency call boxes a
 
 The call boxes provide direct contact with KSU Police.
 
-Sources:
+**Sources**
 
 - [KSU Public Safety — About](https://www.kennesaw.edu/public-safety-police/about/index.php)
 - [KSU Annual Security and Fire Safety Reports](https://www.kennesaw.edu/public-safety-police/clery-act/index.php)
@@ -764,7 +808,7 @@ KSU states that it has transitioned to an **all-electronic lock campus**.
 
 The Door Access Department oversees access to campus electronic and mechanical locks.
 
-Sources:
+**Sources**
 
 - [KSU Door Access](https://campus.kennesaw.edu/offices-services/door-access/)
 - [KSU Door Access Information](https://campus.kennesaw.edu/offices-services/door-access/access-information.php)
@@ -780,7 +824,7 @@ Published standards include hardware such as:
 - Salto WRDB0M4B mullion readers
 - Salto XS4-series lock hardware
 
-Source:
+**Source**
 
 - [KSU Design and Construction Standards](https://campus.kennesaw.edu/offices-services/planning-construction/docs/d-c-standards-and-appendix-combined.pdf)
 
@@ -800,7 +844,7 @@ KSU's 2024 Annual Security and Fire Safety Report described the following electr
 | Hornet Village | Unit doors use electronic access; bedroom doors use electronic locks |
 | University Columns | Each house uses electronic access; bedroom doors use electronic locks |
 
-Source:
+**Source**
 
 - [KSU 2024 Annual Security and Fire Safety Report](https://campus.kennesaw.edu/offices-services/public-safety-police/docs/final-2024-asfr.pdf)
 
@@ -816,7 +860,7 @@ KSU reported in August 2021 that the renovated **Howell Hall on the Marietta Cam
 
 KSU described Howell Hall as its first **100 percent electronic access building**.
 
-Source:
+**Source**
 
 - [KSU — Renovated Howell Hall](https://www.kennesaw.edu/news/stories/2021/ksu-renovated-howell-hall-residence.php)
 
@@ -841,7 +885,7 @@ KSU lists request paths for:
 - Student Conduct and Academic Integrity matters
 - Human Resources matters
 
-Source:
+**Source**
 
 - [KSU Door Access — Audit Request](https://campus.kennesaw.edu/offices-services/door-access/audit-trail.php)
 
@@ -855,7 +899,7 @@ The University System of Georgia retention schedule lists:
 | Security access logs | 6 months |
 | Securities log | 60 days |
 
-Source:
+**Source**
 
 - [USG Records Retention — Security Access Records](https://www.usg.edu/records-management/schedules/all-schedules/)
 
@@ -880,7 +924,7 @@ KSU states that:
 - each credential normally must be refreshed every seven days
 - some access levels may require more frequent updates
 
-Sources:
+**Sources**
 
 - [KSU Mobile Talon Card](https://campus.kennesaw.edu/offices-services/talon-one/mobile-credential.php)
 - [KSU Door Access — Locks on Campus](https://campus.kennesaw.edu/offices-services/door-access/lock-types.php)
@@ -908,7 +952,7 @@ The policy defines **Sensitive Information** as information requiring special pr
 - appropriate university-provided storage and access controls
 - systems storing university information to maintain a data-protection strategy and undergo vulnerability scanning and patching
 
-Sources:
+**Sources**
 
 - [KSU Data Security Policy — copy published by KSUALPRs](https://ksualprs.com/uploads/data-security-policy.pdf)
 - [KSU UITS — Policies and Standards](https://www.kennesaw.edu/uits/security/policies-standards.php)
@@ -926,7 +970,7 @@ KSUALPRs specifically discusses:
 - the level of detail available to KSU through Flock's external Network Audit records
 - reported security findings involving Flock hardware and services
 
-Source:
+**Source**
 
 - [KSUALPRs — Flock Safety and KSU's Data Security Policy](https://ksualprs.com/blog/data-security-policy/)
 
@@ -945,7 +989,7 @@ KSU also currently states that it uses **Retrieval of Vehicle Registration**, or
 - have not purchased a permit
 - have not registered their vehicle in the Parking Portal
 
-Sources:
+**Sources**
 
 - [KSU Student Permits](https://campus.kennesaw.edu/offices-services/parking/parking-information/student-permits.php)
 - [KSU Parking News](https://campus.kennesaw.edu/offices-services/parking/parking-information/parking-news.php)
@@ -973,7 +1017,7 @@ A KSU active-contract list published in 2026 identified:
 | Term shown through | June 30, 2026 |
 | Procurement reference | PE-54300-SS-2025-000000046 |
 
-Source:
+**Source**
 
 - [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/procurement-payment-services/procurement/docs/expanded-university-contracts.pdf)
 
@@ -1005,7 +1049,7 @@ Procurement reference:
 
 **PE-54300-SS-2026-000000099**
 
-Source:
+**Source**
 
 - [KSU University Contracts](https://campus.kennesaw.edu/offices-services/fiscal-services/procurement-payment-services/procurement/docs/expanded-university-contracts.pdf)
 
@@ -1028,7 +1072,7 @@ A 2017 KSU Public Safety article stated that the Office of Public Safety Systems
 
 The same article stated that Public Safety Systems expanded camera coverage in five university parking decks and upgraded housing entry access.
 
-Source:
+**Source**
 
 - [KSU — Public Safety and University Police Named Nation's Top Safety Department](https://www.kennesaw.edu/news/stories/2017/campus_safety_award.php)
 
@@ -1043,7 +1087,7 @@ The public records reviewed here do not establish:
 
 USG's current retention schedule requires vehicle/body-worn recordings to be retained for at least **180 days**, with longer retention for footage connected to investigations, accidents, detainments, or use of force.
 
-Source:
+**Source**
 
 - [USG Records Retention — Police, Security and Safety](https://www.usg.edu/records-management/schedules/all-schedules/)
 
@@ -1059,7 +1103,7 @@ KSU Public Safety currently describes SafeWalk as a virtual escort feature.
 
 KSU's Annual Security and Fire Safety reporting states that SafeWalk can allow friends or family to follow a user's walk using a **GPS-enabled map in real time**.
 
-Sources:
+**Sources**
 
 - [KSU Public Safety](https://campus.kennesaw.edu/offices-services/public-safety-police/)
 - [KSU Public Safety Services](https://campus.kennesaw.edu/offices-services/public-safety-police/services/)
@@ -1088,13 +1132,13 @@ KSU states that RAVE and Alertus are managed through the Office of Emergency Man
 - university web channels
 - digital messaging
 
-Source:
+**Source**
 
 - [KSU UITS — IT Communications](https://campus.kennesaw.edu/offices-services/uits/technology-guides/it-communications.php)
 
 KSU's Emergency Operations Plan states that the mass-notification system is opt-out and that faculty, staff, and student data is automatically uploaded.
 
-Source:
+**Source**
 
 - [KSU Emergency Operations Plan](https://www.kennesaw.edu/emergency-management/about/docs/23-24-ksu-eop.pdf)
 
@@ -1109,7 +1153,7 @@ KSU states that Cobb County Emergency Management Agency has:
 
 The three county sirens are activated by Cobb County EMA.
 
-Source:
+**Source**
 
 - [KSU Emergency Notifications](https://www.kennesaw.edu/emergency-management/emergency-notification.php)
 
@@ -1133,7 +1177,7 @@ Recipient:
 
 **City of Marietta**
 
-Source:
+**Source**
 
 - [Georgia OPB — Public Safety and Community Violence Reduction Grant](https://opb.georgia.gov/public-safety-and-community-violence-reduction-grant-0)
 
@@ -1179,7 +1223,7 @@ Capital construction project records other than permanent as-built material are 
 
 **11 years after project completion**
 
-Sources:
+**Sources**
 
 - [USG Records Retention Schedules](https://www.usg.edu/records-management/schedules/)
 - [USG Police, Security and Safety Records](https://www.usg.edu/records-management/schedules/all-schedules/)
@@ -1214,7 +1258,7 @@ law-enforcement agency in its definition when the agency performs covered law-en
 
 That makes the statute directly applicable to KSU Police's ALPR use.
 
-Source:
+**Source**
 
 - [Georgia Code § 35-1-22](https://law.justia.com/codes/georgia/title-35/chapter-1/section-35-1-22/)
 
@@ -1278,7 +1322,7 @@ Captured license-plate data collected by a law-enforcement agency is expressly e
 
 This exemption concerns captured plate data itself. Administrative records such as contracts, invoices, policies, training, configuration, and account records are analyzed separately under the Open Records Act and any applicable exemptions.
 
-Source:
+**Source**
 
 - [Georgia Code § 35-1-22](https://law.justia.com/codes/georgia/title-35/chapter-1/section-35-1-22/)
 
@@ -1296,7 +1340,7 @@ Of particular relevance to vendor-hosted surveillance records, O.C.G.A. § 50-18
 
 A private-vendor arrangement cannot itself be used to eliminate public access otherwise required by law.
 
-Source:
+**Source**
 
 - [Georgia Code § 50-18-71](https://law.justia.com/codes/georgia/title-50/chapter-18/article-4/section-50-18-71/)
 
@@ -1329,7 +1373,7 @@ Whether an individual record or field is releasable depends on the record and ap
 - on property under Board of Regents jurisdiction
 - on public or private property within **500 yards** of Board of Regents property
 
-Source:
+**Source**
 
 - [Georgia Code § 20-3-72](https://law.justia.com/codes/georgia/title-20/chapter-3/article-2/part-2/section-20-3-72/)
 
@@ -1347,7 +1391,7 @@ The statute addresses private conversations, surveillance in private places, and
 
 It also contains exceptions for certain security, crime-prevention, and crime-detection surveillance.
 
-Source:
+**Source**
 
 - [Georgia Code § 16-11-62](https://law.justia.com/codes/georgia/title-16/chapter-11/article-3/part-1/section-16-11-62/)
 
@@ -1355,7 +1399,7 @@ Georgia separately addresses certain law-enforcement interceptions through:
 
 **O.C.G.A. § 16-11-64**
 
-Source:
+**Source**
 
 - [Georgia Code § 16-11-64](https://law.justia.com/codes/georgia/title-16/chapter-11/article-3/part-1/section-16-11-64/)
 
@@ -1384,7 +1428,7 @@ The Department explained that qualifying records of a university law-enforcement
 
 The same letter explained that housing or disciplinary records maintained by university officials outside the law-enforcement unit remain protected education records when they otherwise meet FERPA's definition.
 
-Source:
+**Source**
 
 - [U.S. Department of Education — Letter to Kennesaw State University](https://studentprivacy.ed.gov/sites/default/files/resource_document/file/kennesawuniversity_0.pdf)
 
@@ -1410,7 +1454,7 @@ Authority:
 
 KSU states that its Annual Security and Fire Safety Report is published in compliance with the Clery Act and contains campus crime statistics, safety programs, and university policy information.
 
-Source:
+**Source**
 
 - [KSU Clery Act and Campus Security](https://campus.kennesaw.edu/faculty-staff/human-resources/clery-act.php)
 
@@ -1466,7 +1510,7 @@ Documented award:
 
 **$642,213**
 
-Sources:
+**Sources**
 
 - [Georgia OPB Grant Awards](https://opb.georgia.gov/public-safety-and-community-violence-reduction-grant-0)
 - [KSU Research and Service Foundation](https://campus.kennesaw.edu/offices-services/research/about/research-service-foundation/index.php)
@@ -1519,7 +1563,7 @@ shares Flock networks with
 
 **U.S. Postal Inspection Service**
 
-Source for sharing relationships:
+**Source for sharing relationships**
 
 - [KSU Flock Sharing Report — January 22, 2026](https://raw.githubusercontent.com/ksualprs/flock-sharing-data/main/reports/kennesaw-state-university-ga-pd/2026-01-22.csv)
 
@@ -1559,7 +1603,7 @@ KSUALPRs has documented a broad set of misuse cases involving agencies connected
 
 KSU's published 12-day general VMS minimum and USG's current 30-day security-surveillance retention schedule are both public records. Current implementation and reconciliation of those published periods remain open.
 
-See:
+**See also**
 
 - [Boundaries](Boundaries)
 
@@ -1702,7 +1746,7 @@ Because USG requires as-built plans, layouts, and specifications to be retained 
 - any documented KSU connection to Operation Shield
 - any documented direct KSU connection to APD Genetec
 
-See:
+**See also**
 
 - [Open Leads](Open-Leads)
 - [Sources of Interest](Sources-of-Interest)
@@ -1737,6 +1781,21 @@ Examples include:
 
 ---
 
+## Image sources and credits
+
+These image links are intentionally tied to source pages that substantiate the relationship shown.
+
+| Image | What it supports | Source |
+|---|---|---|
+| KSU Flock Falcon installation | KSU Flock ALPR deployment and KSUALPRs field documentation | https://ksualprs.com/ |
+| KSU Flock Raven installation | KSU Raven deployment and KSUALPRs device mapping | https://ksualprs.com/map/ |
+| KSUALPRs logo | Identification and credit for KSUALPRs research used throughout this page | https://ksualprs.com/ |
+| Electronic Frontier Foundation logo | Identification and credit for EFF / Atlas of Surveillance research | https://www.eff.org/ |
+
+**Logo/trademark note:** Organization names and logos are trademarks of their respective owners. Images are included here solely for identification, source attribution, and documentation.
+
+---
+
 ## Related pages
 
 - [Atlanta Police Department](Atlanta-Police-Department)
@@ -1747,3 +1806,7 @@ Examples include:
 - [Open Leads](Open-Leads)
 - [Sources of Interest](Sources-of-Interest)
 - [Boundaries](Boundaries)
+- [KSUALPRs](https://ksualprs.com/)
+- [KSUALPRs GitHub — Flock Sharing Data](https://github.com/ksualprs/flock-sharing-data)
+- [EFF Atlas of Surveillance](https://www.atlasofsurveillance.org/)
+- [EFF Atlas — Kennesaw State University Police](https://www.atlasofsurveillance.org/a/GA0331200ALPR)
