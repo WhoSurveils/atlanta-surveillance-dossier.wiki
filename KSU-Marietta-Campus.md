@@ -3,7 +3,7 @@
 > Regional surveillance connection involving Kennesaw State University, the Marietta Campus, Flock Safety, and Atlanta-area public-safety agencies.
 
 <p align="center">
-  <img src="assets/ksu-flock-falcon.png" alt="Known KSU Flock Falcon camera on campus infrastructure" width="760">
+  <img src="https://ksualprs.com/_astro/camera-hero.CaXEiZAE_1BCpE8.png" alt="Known KSU Flock Falcon camera on campus infrastructure" width="760">
 </p>
 
 <p align="center"><sub><b>Known KSU Flock Falcon installation.</b> Image published by <a href="https://ksualprs.com/">KSUALPRs</a>. <a href="https://ksualprs.com/">Source</a>.</sub></p>
@@ -33,7 +33,7 @@
 <sub>Student-led KSU surveillance research, public-records work, device mapping, and source preservation. <a href="https://github.com/ksualprs/flock-sharing-data">GitHub</a>.</sub>
 </td>
 <td align="center" width="50%">
-<img src="assets/eff-logo.png" alt="Electronic Frontier Foundation logo" width="190"><br>
+<img src="https://w2.eff.org/press/logos/EFF-logo-text.png" alt="Electronic Frontier Foundation logo" width="190"><br>
 <b><a href="https://www.eff.org/">Electronic Frontier Foundation</a></b><br>
 <sub>EFF's Atlas of Surveillance provides a key independent public reference for KSU Police's documented ALPR deployment. <a href="https://github.com/EFForg">GitHub</a>.</sub>
 </td>
@@ -171,7 +171,7 @@ It is not an official KSU equipment inventory, but it is one of the most useful 
 ## Flock Raven
 
 <p align="center">
-  <img src="assets/ksu-flock-raven.png" alt="Known KSU Flock Raven device" width="360">
+  <img src="https://ksualprs.com/_astro/raven-1.DulU-8zk_2jI9bo.jpg" alt="Known KSU Flock Raven device" width="360">
 </p>
 
 <p align="center"><sub><b>Known KSU Flock Raven installation.</b> Image published by <a href="https://ksualprs.com/">KSUALPRs</a>. <a href="https://ksualprs.com/map/">KSUALPRs map</a>.</sub></p>
