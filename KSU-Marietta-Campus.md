@@ -3,7 +3,7 @@
 > Regional surveillance connection involving Kennesaw State University, the Marietta Campus, Flock Safety, and Atlanta-area public-safety agencies.
 
 <p align="center">
-  <img src="assets/ksu-marietta-campus-sign.png" alt="Kennesaw State University Marietta Campus entrance sign" width="760">
+  <img src="https://www.kennesaw.edu/images/general/about-ksu-statue.jpg" alt="Kennesaw State University Marietta Campus entrance sign" width="760">
 </p>
 
 <p align="center"><sub><b>Kennesaw State University Marietta Campus entrance sign.</b> Image from <a href="https://www.kennesaw.edu/about/index.php">Kennesaw State University — About</a>.</sub></p>
