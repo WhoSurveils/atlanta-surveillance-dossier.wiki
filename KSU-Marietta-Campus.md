@@ -3,10 +3,10 @@
 > Regional surveillance connection involving Kennesaw State University, the Marietta Campus, Flock Safety, and Atlanta-area public-safety agencies.
 
 <p align="center">
-  <img src="https://ksualprs.com/_astro/camera-hero.CaXEiZAE_1BCpE8.png" alt="Known KSU Flock Falcon camera on campus infrastructure" width="760">
+  <img src="assets/ksu-marietta-campus-sign.png" alt="Kennesaw State University Marietta Campus entrance sign" width="760">
 </p>
 
-<p align="center"><sub><b>Known KSU Flock Falcon installation.</b> Image published by <a href="https://ksualprs.com/">KSUALPRs</a>. <a href="https://ksualprs.com/">Source</a>.</sub></p>
+<p align="center"><sub><b>Kennesaw State University Marietta Campus entrance sign.</b> Image from <a href="https://www.kennesaw.edu/about/index.php">Kennesaw State University — About</a>.</sub></p>
 
 **Jump to:** [Scope](#scope) · [Flock ALPR](#flock-safety-alpr-network) · [Raven](#flock-raven) · [Sharing](#flock-sharing-data) · [Video](#video-management-system) · [Door access](#electronic-door-access) · [Law](#state--federal-law) · [Open leads](#open-leads) · [Records](#records)
 
@@ -28,7 +28,7 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="https://github.com/ksualprs.png?size=200" alt="KSUALPRs logo" width="190"><br>
+<img src="https://avatars.githubusercontent.com/u/322559643?s=400&v=4" alt="KSUALPRs logo" width="190"><br>
 <b><a href="https://ksualprs.com/">KSUALPRs</a></b><br>
 <sub>Student-led KSU surveillance research, public-records work, device mapping, and source preservation. <a href="https://github.com/ksualprs/flock-sharing-data">GitHub</a>.</sub>
 </td>
@@ -1783,13 +1783,13 @@ Examples include:
 
 ## Image sources and credits
 
-These image links are intentionally tied to source pages that substantiate the relationship shown.
+These image links are intentionally tied to source pages that substantiate the relationship shown. The lead image is an official KSU Marietta Campus image; the Raven image remains included as device-level documentation from KSUALPRs.
 
 | Image | What it supports | Source |
 |---|---|---|
-| KSU Flock Falcon installation | KSU Flock ALPR deployment and KSUALPRs field documentation | https://ksualprs.com/ |
+| KSU Marietta Campus entrance sign | Official Kennesaw State University identification of the Marietta Campus featured on this page | https://www.kennesaw.edu/about/index.php |
 | KSU Flock Raven installation | KSU Raven deployment and KSUALPRs device mapping | https://ksualprs.com/map/ |
-| KSUALPRs logo | Identification and credit for KSUALPRs research used throughout this page | https://ksualprs.com/ |
+| KSUALPRs logo | Identification and credit for KSUALPRs research used throughout this page | https://github.com/ksualprs |
 | Electronic Frontier Foundation logo | Identification and credit for EFF / Atlas of Surveillance research | https://www.eff.org/ |
 
 **Logo/trademark note:** Organization names and logos are trademarks of their respective owners. Images are included here solely for identification, source attribution, and documentation.
